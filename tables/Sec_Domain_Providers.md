@@ -15,6 +15,7 @@ The external authentication providers, linked to the domain. Contains data about
 
 | Name | Type | Description |
 | - | - | --- |
+|[Auto_Create_Account](#auto_create_account)|`char(3)` Allowed: `NON`, `EXT`, `INT`|Controls automatic account creation when this provider authenticates a user and no matching ERP.net account exists. NON disables automatic creation, EXT creates an external community user, and INT creates an internal user.|
 |[Client_ID](#client_id)|`nvarchar(254)` |This is the Client_ID of our registration within the provider.|
 |[Client_Secret](#client_secret)|`nvarchar(254)` |This is the password, which we, as a client app, use to access the authentication provider.|
 |[Display_Name](#display_name)|`nvarchar(254)` `ML`|Specifies the (multi-language) display name of the button in the login form. Especially useful for multi-tenant providers.|
@@ -27,6 +28,43 @@ The external authentication providers, linked to the domain. Contains data about
 |[Tenant_ID](#tenant_id)|`nvarchar(254)` |When the authentication provider is multi-tenant, this specifies the tenant ID. For example, Google, Facebook and Microsoft are singe-tenant, while AzureAD is multi-tenant.|
 
 ## Columns
+
+### Auto_Create_Account
+
+
+Controls automatic account creation when this provider authenticates a user and no matching ERP.net account exists. NON disables automatic creation, EXT creates an external community user, and INT creates an internal user.
+
+| Property | Value |
+| - | - |
+|Allowed Values|`NON`, `EXT`, `INT`|
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|NON|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|3|
+|Order|2147483647|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|no|
+|RTF|no|
+|Sortable|yes|
+|Summary Type|None|
+|Supports EQUALS_IN|no|
+|Type|char(3)|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### Auto_Create_Account - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|no|no|
 
 ### Client_ID
 

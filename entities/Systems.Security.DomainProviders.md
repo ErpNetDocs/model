@@ -36,6 +36,7 @@ Aggregate Root:
 
 | Name | Type | Description |
 | ---- | ---- | --- |
+| [AutoCreateAccount](Systems.Security.DomainProviders.md#autocreateaccount) | [AutoCreateAccountMode](Systems.Security.DomainProviders.md#autocreateaccount) | Controls automatic account creation when this provider authenticates a user and no matching ERP.net account exists. NON disables automatic creation, EXT creates an external community user, and INT creates an internal user.`Required` `Default(&quot;NON&quot;)` `Filter(eq)` `ORD` `Introduced in version 27.1.2.14` |
 | [ClientID](Systems.Security.DomainProviders.md#clientid) | string (254) __nullable__ | This is the Client_ID of our registration within the provider. |
 | [ClientSecret](Systems.Security.DomainProviders.md#clientsecret) | string (254) __nullable__ | This is the password, which we, as a client app, use to access the authentication provider. |
 | [DisplayName](Systems.Security.DomainProviders.md#displayname) | [MultilanguageString (254)](../data-types.md#multilanguagestring) __nullable__ | Specifies the (multi-language) display name of the button in the login form. Especially useful for multi-tenant providers. |
@@ -61,6 +62,26 @@ Aggregate Root:
 
 
 ## Attribute Details
+
+### AutoCreateAccount
+
+Controls automatic account creation when this provider authenticates a user and no matching ERP.net account exists. NON disables automatic creation, EXT creates an external community user, and INT creates an internal user.`Required` `Default(&quot;NON&quot;)` `Filter(eq)` `ORD` `Introduced in version 27.1.2.14`
+
+Type: **[AutoCreateAccountMode](Systems.Security.DomainProviders.md#autocreateaccount)**  
+Category: **System**  
+Generic enum type for AutoCreateAccountMode properties  
+Allowed Values (Systems.Security.AutoCreateAccountMode Enum Members)  
+
+| Value | Description |
+| ---- | --- |
+| NotAllowed | Sign-in requires an existing matching ERP.net account.. Stored as 'NON'. <br /> Database Value: 'NON' <br /> Model Value: 0 <br /> Domain API Value: 'NotAllowed' |
+| CreateExternalUser | Creates an external community user if no matching ERP.net account exists.. Stored as 'EXT'. <br /> Database Value: 'EXT' <br /> Model Value: 1 <br /> Domain API Value: 'CreateExternalUser' |
+| CreateInternalUser | Creates an internal user if no matching ERP.net account exists.. Stored as 'INT'. <br /> Database Value: 'INT' <br /> Model Value: 2 <br /> Domain API Value: 'CreateInternalUser' |
+
+Supported Filters: **Equals**  
+Supports Order By: **True**  
+Default Value: **NotAllowed**  
+Show in UI: **ShownByDefault**  
 
 ### ClientID
 
