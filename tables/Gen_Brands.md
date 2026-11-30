@@ -32,11 +32,11 @@ Unique identifier of the record.
 |Auto Complete|no|
 |Data Filter|no|
 |Default Value|NewGuid|
-|Enter Stop|yes|
+|Enter Stop|no|
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|-1|
-|Order|2147483647|
+|Order|0|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -48,7 +48,7 @@ Unique identifier of the record.
 |Supports EQUALS_IN|yes|
 |Type|uniqueidentifier|
 |UI Memo Editor|no|
-|UI Width|Medium|
+|UI Width|100|
 |User Login|no|
 |Visible|no|
 
@@ -73,7 +73,7 @@ Unique code identifying the brand.
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|16|
-|Order|2147483647|
+|Order|1|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -85,7 +85,7 @@ Unique code identifying the brand.
 |Supports EQUALS_IN|no|
 |Type|nvarchar(16) (Allows NULL)|
 |UI Memo Editor|no|
-|UI Width|Medium|
+|UI Width|100|
 |User Login|no|
 |Visible|yes|
 
@@ -103,7 +103,7 @@ Indicates whether the brand is active.
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|-1|
-|Order|2147483647|
+|Order|6|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -115,7 +115,7 @@ Indicates whether the brand is active.
 |Supports EQUALS_IN|no|
 |Type|bit|
 |UI Memo Editor|no|
-|UI Width|Medium|
+|UI Width|100|
 |User Login|no|
 |Visible|yes|
 
@@ -139,10 +139,10 @@ Logo of the brand.
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|-1|
-|Order|2147483647|
+|Order|4|
 |Ownership Reference|no|
 |Pasword|no|
-|Picture|no|
+|Picture|yes|
 |Primary Key|no|
 |Readonly|no|
 |RTF|no|
@@ -151,7 +151,7 @@ Logo of the brand.
 |Supports EQUALS_IN|no|
 |Type|varbinary (Allows NULL)|
 |UI Memo Editor|no|
-|UI Width|Medium|
+|UI Width|100|
 |User Login|no|
 |Visible|yes|
 
@@ -169,7 +169,7 @@ The main manufacturer of the products under this brand.
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|254|
-|Order|2147483647|
+|Order|3|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -181,7 +181,7 @@ The main manufacturer of the products under this brand.
 |Supports EQUALS_IN|no|
 |Type|nvarchar(254) (Allows NULL)|
 |UI Memo Editor|no|
-|UI Width|Medium|
+|UI Width|100|
 |User Login|no|
 |Visible|yes|
 
@@ -199,7 +199,7 @@ Name of the brand.
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|254|
-|Order|2147483647|
+|Order|2|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -211,7 +211,7 @@ Name of the brand.
 |Supports EQUALS_IN|no|
 |Type|nvarchar(254) (MultiLanguage)|
 |UI Memo Editor|no|
-|UI Width|Medium|
+|UI Width|100|
 |User Login|no|
 |Visible|yes|
 
@@ -229,7 +229,7 @@ Additional information about the brand.
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|254|
-|Order|2147483647|
+|Order|5|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -241,7 +241,7 @@ Additional information about the brand.
 |Supports EQUALS_IN|no|
 |Type|nvarchar(254) (Allows NULL)|
 |UI Memo Editor|no|
-|UI Width|Medium|
+|UI Width|100|
 |User Login|no|
 |Visible|yes|
 

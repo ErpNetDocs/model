@@ -35,11 +35,11 @@ Aggregate Tree
 
 | Name | Type | Description |
 | ---- | ---- | --- |
-| [Code](General.Products.Brands.md#code) | string (16) __nullable__ | Unique code identifying the brand. `ORD` |
-| [IsActive](General.Products.Brands.md#isactive) | boolean | Indicates whether the brand is active. `Required` `Default(true)` `Filter(eq)` |
+| [Code](General.Products.Brands.md#code) | string (16) __nullable__ | Unique code identifying the brand.`ORD` |
+| [IsActive](General.Products.Brands.md#isactive) | boolean | Indicates whether the brand is active.`Required` `Default(true)` `Filter(eq)` |
 | [Logo](General.Products.Brands.md#logo) | byte[] __nullable__ | Logo of the brand. |
 | [Manufacturer](General.Products.Brands.md#manufacturer) | string (254) __nullable__ | The main manufacturer of the products under this brand. |
-| [Name](General.Products.Brands.md#name) | [MultilanguageString (254)](../data-types.md#multilanguagestring) | Name of the brand. `Required` |
+| [Name](General.Products.Brands.md#name) | [MultilanguageString (254)](../data-types.md#multilanguagestring) | Name of the brand.`Required` |
 | [Notes](General.Products.Brands.md#notes) | string (254) __nullable__ | Additional information about the brand. |
 
 
@@ -60,7 +60,7 @@ Aggregate Tree
 
 ### Code
 
-Unique code identifying the brand. `ORD`
+Unique code identifying the brand.`ORD`
 
 Type: **string (16) __nullable__**  
 Indexed: **True**  
@@ -72,7 +72,7 @@ Show in UI: **ShownByDefault**
 
 ### IsActive
 
-Indicates whether the brand is active. `Required` `Default(true)` `Filter(eq)`
+Indicates whether the brand is active.`Required` `Default(true)` `Filter(eq)`
 
 Type: **boolean**  
 Category: **System**  
@@ -86,7 +86,7 @@ Show in UI: **ShownByDefault**
 Logo of the brand.
 
 Type: **byte[] __nullable__**  
-Category: **System**  
+Category: **Delay Loaded Attributes**  
 Supported Filters: **NotFilterable**  
 Supports Order By: **False**  
 Show in UI: **ShownByDefault**  
@@ -104,7 +104,7 @@ Show in UI: **ShownByDefault**
 
 ### Name
 
-Name of the brand. `Required`
+Name of the brand.`Required`
 
 Type: **[MultilanguageString (254)](../data-types.md#multilanguagestring)**  
 Category: **System**  
