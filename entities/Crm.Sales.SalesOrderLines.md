@@ -807,6 +807,7 @@ Type: **[Products](General.Products.Products.md)**
 Indexed: **True**  
 Category: **System**  
 Supported Filters: **Equals, EqualsIn**  
+[Filterable Reference](https://docs.erp.net/dev/domain-api/filterable-references.html): **True**  
 Show in UI: **ShownByDefault**  
 
 Back-End Default Expression:  

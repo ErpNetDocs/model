@@ -802,6 +802,8 @@
     href: Inv_Scrap_Types.md
   - name: Inv_Serial_Numbers
     href: Inv_Serial_Numbers.md
+  - name: Inv_Stock_Movements_Monthly_Summary
+    href: Inv_Stock_Movements_Monthly_Summary.md
   - name: Inv_Store_Bins
     href: Inv_Store_Bins.md
   - name: Inv_Store_Groups
