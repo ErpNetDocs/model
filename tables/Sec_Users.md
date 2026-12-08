@@ -21,6 +21,7 @@ User logins. Entity: Sec_Users
 |[Email](#email)|`nvarchar(254)` |Unique email of the user. Can be NULL because there may be login providers that don't use emails.|
 |[Email_Confirmed](#email_confirmed)|`bit` Readonly|Indicates whether the email address for the specified user has been verified.|
 |[Is_Admin](#is_admin)|`bit` |1 if the user is administrator, otherwise 0.|
+|[Last_Login_Time_Utc](#last_login_time_utc)|`datetime` Readonly|The date and time (in UTC) of the user's most recent successful sign-in. NULL when no sign-in has been recorded.|
 |[Lockout_End_Utc](#lockout_end_utc)|`datetime` |Contains the date and time (in UTC) until the user is locked. NULL when the user is not locked.|
 |[Login](#login)|`nvarchar(64)` |The login name of the user, which is usually the email|
 |[Model_Id](#model_id)|`uniqueidentifier` |The AI model associated with the user for their interactions. NULL means that this user has no AI model associated.|
@@ -399,6 +400,42 @@ Indicates whether the email address for the specified user has been verified.
 | Filter Type | Default | Include Nulls | Hidden by Default |
 | - | - | - | - |
 |Equals|`NULL`|no|no|
+
+### Last_Login_Time_Utc
+
+
+The date and time (in UTC) of the user's most recent successful sign-in. NULL when no sign-in has been recorded.
+
+| Property | Value |
+| - | - |
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|None|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|-1|
+|Order|2147483647|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|yes|
+|RTF|no|
+|Sortable|no|
+|Summary Type|None|
+|Supports EQUALS_IN|no|
+|Type|datetime (Allows NULL)|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### Last_Login_Time_Utc - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|GreaterThanOrLessThan|None|no|no|
 
 ### Lockout_End_Utc
 

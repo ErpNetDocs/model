@@ -804,6 +804,8 @@
       href: Logistics.Inventory.SerialNumbers.md
     - name: StockMovementsMonthlySummary
       href: Logistics.Inventory.StockMovementsMonthlySummary.md
+    - name: StockMovementSummary
+      href: Logistics.Inventory.StockMovementSummary.md
     - name: StoreBins
       href: Logistics.Inventory.StoreBins.md
     - name: StoreGroups
@@ -1051,6 +1053,8 @@
       href: Projects.Agile.Projects.md
     - name: ProjectStakeholders
       href: Projects.Agile.ProjectStakeholders.md
+    - name: ProjectTeamMembers
+      href: Projects.Agile.ProjectTeamMembers.md
     - name: ProjectTypeCaseCategories
       href: Projects.Agile.ProjectTypeCaseCategories.md
     - name: ProjectTypes
@@ -1059,6 +1063,8 @@
       href: Projects.Agile.Sprints.md
     - name: StakeholderRoles
       href: Projects.Agile.StakeholderRoles.md
+    - name: TeamRoles
+      href: Projects.Agile.TeamRoles.md
     - name: TimeEntries
       href: Projects.Agile.TimeEntries.md
     - name: UserStateCaseCategories
