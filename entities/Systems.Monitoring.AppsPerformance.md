@@ -28,20 +28,20 @@ Aggregate Tree
 
 | Name | Type | Description |
 | ---- | ---- | --- |
-| [Application](Systems.Monitoring.AppsPerformance.md#application) | string (64) | The name of the application that executes the operation`Required` `Filter(eq;ge;le)` `ORD` |
-| [BusyTimeHoursPerDay](Systems.Monitoring.AppsPerformance.md#busytimehoursperday) | double | Busy time in percentage per day`Required` `Filter(ge;le)` `ORD` |
+| [Application](Systems.Monitoring.AppsPerformance.md#application) | string (64) __nullable__ | The name of the application that executes the operation`Filter(eq;ge;le)` `ORD` |
+| [BusyTimeHoursPerDay](Systems.Monitoring.AppsPerformance.md#busytimehoursperday) | double __nullable__ | Busy time in percentage per day`Filter(ge;le)` `ORD` |
 | [BusyTimePercentage](Systems.Monitoring.AppsPerformance.md#busytimepercentage) | double | Busy time in percentage`Required` `Filter(ge;le)` `ORD` |
-| [Requests](Systems.Monitoring.AppsPerformance.md#requests) | double | The total number of requests the application has made to the server`Required` `Filter(eq;like)` `ORD` |
-| [StatisticsSince](Systems.Monitoring.AppsPerformance.md#statisticssince) | datetime | The date and time since when the statistics are collected`Required` `Filter(ge;le)` `ORD` `Introduced in version 25.1.3.60` |
+| [Requests](Systems.Monitoring.AppsPerformance.md#requests) | double __nullable__ | The total number of requests the application has made to the server`Filter(eq;like)` `ORD` |
+| [StatisticsSince](Systems.Monitoring.AppsPerformance.md#statisticssince) | datetime | The date and time (in UTC) since when the statistics are collected`Required` `Filter(ge;le)` `ORD` `Introduced in version 25.1.3.60` |
 
 
 ## Attribute Details
 
 ### Application
 
-The name of the application that executes the operation`Required` `Filter(eq;ge;le)` `ORD`
+The name of the application that executes the operation`Filter(eq;ge;le)` `ORD`
 
-Type: **string (64)**  
+Type: **string (64) __nullable__**  
 Category: **System**  
 Supported Filters: **Equals, GreaterThanOrLessThan**  
 Supports Order By: **True**  
@@ -50,9 +50,9 @@ Show in UI: **ShownByDefault**
 
 ### BusyTimeHoursPerDay
 
-Busy time in percentage per day`Required` `Filter(ge;le)` `ORD`
+Busy time in percentage per day`Filter(ge;le)` `ORD`
 
-Type: **double**  
+Type: **double __nullable__**  
 Category: **System**  
 Supported Filters: **GreaterThanOrLessThan**  
 Supports Order By: **True**  
@@ -70,9 +70,9 @@ Show in UI: **ShownByDefault**
 
 ### Requests
 
-The total number of requests the application has made to the server`Required` `Filter(eq;like)` `ORD`
+The total number of requests the application has made to the server`Filter(eq;like)` `ORD`
 
-Type: **double**  
+Type: **double __nullable__**  
 Category: **System**  
 Supported Filters: **Equals, Like**  
 Supports Order By: **True**  
@@ -80,7 +80,7 @@ Show in UI: **ShownByDefault**
 
 ### StatisticsSince
 
-The date and time since when the statistics are collected`Required` `Filter(ge;le)` `ORD` `Introduced in version 25.1.3.60`
+The date and time (in UTC) since when the statistics are collected`Required` `Filter(ge;le)` `ORD` `Introduced in version 25.1.3.60`
 
 Type: **datetime**  
 Category: **System**  

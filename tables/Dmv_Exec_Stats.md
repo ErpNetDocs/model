@@ -19,7 +19,7 @@ Execution statistics dynamic management view. Entity: Dmv_Exec_Stats (Introduced
 |[Kind](#kind)|`nvarchar(64)` |The operation kind. Various operation kinds exist, e.g. Db, Long Procs etc.|
 |[Max_Time_Ms](#max_time_ms)|`float` |The maximum time of one operation execution|
 |[Operation](#operation)|`nvarchar(128)` |The operation name|
-|[Statistics_Since](#statistics_since)|`datetime` |The date and time since when the statistics are collected|
+|[Statistics_Since](#statistics_since)|`datetime` |The date and time (in UTC) since when the statistics are collected|
 |[Total_Time_Ms](#total_time_ms)|`float` |Total time spent for the operation|
 
 ## Columns
@@ -159,7 +159,7 @@ The database in which the operation is executed
 |Sortable|yes|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|nvarchar(64)|
+|Type|nvarchar(64) (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -169,7 +169,7 @@ The database in which the operation is executed
 
 | Filter Type | Default | Include Nulls | Hidden by Default |
 | - | - | - | - |
-|Equals|`NULL`|no|yes|
+|Equals|`NULL`|yes|yes|
 |Like|None|no|no|
 
 ### Is_Long_Polling
@@ -321,7 +321,7 @@ The operation name
 ### Statistics_Since
 
 
-The date and time since when the statistics are collected
+The date and time (in UTC) since when the statistics are collected
 
 | Property | Value |
 | - | - |

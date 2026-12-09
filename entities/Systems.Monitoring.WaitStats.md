@@ -31,7 +31,7 @@ Aggregate Tree
 | [Database](Systems.Monitoring.WaitStats.md#database) | string (64) | The database in which the wait operation is located`Required` `Filter(eq;like)` `ORD` |
 | [MaxHoldLockTimeMs](Systems.Monitoring.WaitStats.md#maxholdlocktimems) | double | Maximum time a lock was held, measured in milliseconds.`Required` |
 | [MaxWaitTimeMs](Systems.Monitoring.WaitStats.md#maxwaittimems) | double | Maximum wait time for acquiring a lock, measured in milliseconds.`Required` |
-| [StatisticsSince](Systems.Monitoring.WaitStats.md#statisticssince) | datetime | The date and time since when the statistics are collected`Required` `Filter(ge;le)` |
+| [StatisticsSince](Systems.Monitoring.WaitStats.md#statisticssince) | datetime | The date and time (in UTC) since when the statistics are collected`Required` `Filter(ge;le)` |
 | [TotalFailedAttempts](Systems.Monitoring.WaitStats.md#totalfailedattempts) | double | Indicates the total number of unsuccessful attempts to acquire locks.`Required` |
 | [TotalFailWaitTimeMs](Systems.Monitoring.WaitStats.md#totalfailwaittimems) | double | Общо време на изчакване за неуспешни заключвания, измерено в милисекунди.`Required` |
 | [TotalHoldLockTimeMs](Systems.Monitoring.WaitStats.md#totalholdlocktimems) | double | Indicates the total duration locks are held, measured in milliseconds.`Required` |
@@ -76,7 +76,7 @@ Show in UI: **ShownByDefault**
 
 ### StatisticsSince
 
-The date and time since when the statistics are collected`Required` `Filter(ge;le)`
+The date and time (in UTC) since when the statistics are collected`Required` `Filter(ge;le)`
 
 Type: **datetime**  
 Category: **System**  

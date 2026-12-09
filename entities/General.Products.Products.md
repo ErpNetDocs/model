@@ -85,6 +85,7 @@ Aggregate Tree
 | Name | Type | Description |
 | ---- | ---- | --- |
 | [BaseMeasurementCategory](General.Products.Products.md#basemeasurementcategory) | [MeasurementCategories](General.Products.MeasurementCategories.md) | The base measurement category for quantities of this product. |
+| [Brand](General.Products.Products.md#brand) | [Brands](General.Products.Brands.md) (nullable) | The brand associated with the product. |
 | [CargoType](General.Products.Products.md#cargotype) | [CargoTypes](Logistics.Shipment.CargoTypes.md) (nullable) | Specifies what type of cargo this product is. Required when generating transportation requisitions. NULL means unspecified. |
 | [CostingCurrency](General.Products.Products.md#costingcurrency) | [Currencies](General.Currencies.Currencies.md) (nullable) | Specifies the currency to use for cost calculations for the product. When NULL, the base currency for the enterprise company should be used |
 | [EnterpriseCompany](General.Products.Products.md#enterprisecompany) | [EnterpriseCompanies](General.EnterpriseCompanies.md) (nullable) | Specifies if the product is specific to a given enterprise company and may be used only in documents from this enterprise company. |
@@ -625,6 +626,15 @@ Show in UI: **ShownByDefault**
 
 Front-End Recalc Expressions:  
 `obj.ProductGroup.DefaultMeasurementUnit.MeasurementCategory`
+### Brand
+
+The brand associated with the product.
+
+Type: **[Brands](General.Products.Brands.md) (nullable)**  
+Category: **System**  
+Supported Filters: **Equals, EqualsIn**  
+Show in UI: **ShownByDefault**  
+
 ### CargoType
 
 Specifies what type of cargo this product is. Required when generating transportation requisitions. NULL means unspecified.

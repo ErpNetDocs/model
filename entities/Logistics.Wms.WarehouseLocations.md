@@ -44,8 +44,10 @@ Aggregate Root:
 
 | Name | Type | Description |
 | ---- | ---- | --- |
+| [EnterpriseCompany](Logistics.Wms.WarehouseLocations.md#enterprisecompany) | [EnterpriseCompanies](General.EnterpriseCompanies.md) (nullable) | Specifies the enterprise company associated with the warehouse location. Used when a single Managed Warehouse holds inventory for multiple enterprise companies, including for allocating counted quantities and reconciliation results to the appropriate company. |
 | [RelatedDocument](Logistics.Wms.WarehouseLocations.md#relateddocument) | [Documents](General.Documents.Documents.md) (nullable) | Specifies the document for which the current contents of the warehouse location are being collected or temporarily held. The value is populated during warehouse order execution using the related source or parent document associated with the operation. |
 | [RelatedParty](Logistics.Wms.WarehouseLocations.md#relatedparty) | [Parties](General.Contacts.Parties.md) (nullable) | Specifies the party associated with the current contents of the warehouse location. The value is populated during warehouse order execution based on the party related to the processed document. |
+| [Store](Logistics.Wms.WarehouseLocations.md#store) | [Stores](Logistics.Inventory.Stores.md) (nullable) | Specifies the accounting store associated with the warehouse location. Used when a single Managed Warehouse serves multiple accounting stores, including for allocating counted quantities and reconciliation results to the appropriate store. |
 | [Warehouse](Logistics.Wms.WarehouseLocations.md#warehouse) | [Warehouses](Logistics.Wms.Warehouses.md) | The warehouse containing the location. |
 | [WarehouseZone](Logistics.Wms.WarehouseLocations.md#warehousezone) | [WarehouseZones](Logistics.Wms.WarehouseZones.md) | The zone, which contains the location. |
 
@@ -134,6 +136,15 @@ Show in UI: **HiddenByDefault**
 
 ## Reference Details
 
+### EnterpriseCompany
+
+Specifies the enterprise company associated with the warehouse location. Used when a single Managed Warehouse holds inventory for multiple enterprise companies, including for allocating counted quantities and reconciliation results to the appropriate company.
+
+Type: **[EnterpriseCompanies](General.EnterpriseCompanies.md) (nullable)**  
+Category: **System**  
+Supported Filters: **Equals, EqualsIn**  
+Show in UI: **ShownByDefault**  
+
 ### RelatedDocument
 
 Specifies the document for which the current contents of the warehouse location are being collected or temporarily held. The value is populated during warehouse order execution using the related source or parent document associated with the operation.
@@ -148,6 +159,15 @@ Show in UI: **ShownByDefault**
 Specifies the party associated with the current contents of the warehouse location. The value is populated during warehouse order execution based on the party related to the processed document.
 
 Type: **[Parties](General.Contacts.Parties.md) (nullable)**  
+Category: **System**  
+Supported Filters: **Equals, EqualsIn**  
+Show in UI: **ShownByDefault**  
+
+### Store
+
+Specifies the accounting store associated with the warehouse location. Used when a single Managed Warehouse serves multiple accounting stores, including for allocating counted quantities and reconciliation results to the appropriate store.
+
+Type: **[Stores](Logistics.Inventory.Stores.md) (nullable)**  
 Category: **System**  
 Supported Filters: **Equals, EqualsIn**  
 Show in UI: **ShownByDefault**  

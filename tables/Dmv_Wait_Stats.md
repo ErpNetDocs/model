@@ -14,7 +14,7 @@ Wait statistics dynamic management view. Entity: Dmv_Wait_Stats (Introduced in v
 |[Database](#database)|`nvarchar(64)` |The database in which the wait operation is located|
 |[Max_Hold_Lock_Time_Ms](#max_hold_lock_time_ms)|`float` |Maximum time a lock was held, measured in milliseconds.|
 |[Max_Wait_Time_Ms](#max_wait_time_ms)|`float` |Maximum wait time for acquiring a lock, measured in milliseconds.<br><br><br><br><br><br><br>|
-|[Statistics_Since](#statistics_since)|`datetime` |The date and time since when the statistics are collected|
+|[Statistics_Since](#statistics_since)|`datetime` |The date and time (in UTC) since when the statistics are collected|
 |[Total_Fail_Wait_Time_Ms](#total_fail_wait_time_ms)|`float` |Общо време на изчакване за неуспешни заключвания, измерено в милисекунди.|
 |[Total_Failed_Attempts](#total_failed_attempts)|`float` |Indicates the total number of unsuccessful attempts to acquire locks.|
 |[Total_Hold_Lock_Time_Ms](#total_hold_lock_time_ms)|`float` |Indicates the total duration locks are held, measured in milliseconds.|
@@ -49,7 +49,7 @@ The database in which the wait operation is located
 |Sortable|yes|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|nvarchar(64)|
+|Type|nvarchar(64) (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -59,7 +59,7 @@ The database in which the wait operation is located
 
 | Filter Type | Default | Include Nulls | Hidden by Default |
 | - | - | - | - |
-|Equals|`NULL`|no|yes|
+|Equals|`NULL`|yes|yes|
 |Like|None|no|no|
 
 ### Max_Hold_Lock_Time_Ms
@@ -87,7 +87,7 @@ Maximum time a lock was held, measured in milliseconds.
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|float|
+|Type|float (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -125,7 +125,7 @@ Maximum wait time for acquiring a lock, measured in milliseconds.
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|float|
+|Type|float (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -134,7 +134,7 @@ Maximum wait time for acquiring a lock, measured in milliseconds.
 ### Statistics_Since
 
 
-The date and time since when the statistics are collected
+The date and time (in UTC) since when the statistics are collected
 
 | Property | Value |
 | - | - |
@@ -192,7 +192,7 @@ The date and time since when the statistics are collected
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|float|
+|Type|float (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -223,7 +223,7 @@ Indicates the total number of unsuccessful attempts to acquire locks.
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|float|
+|Type|float (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -254,7 +254,7 @@ Indicates the total duration locks are held, measured in milliseconds.
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|float|
+|Type|float (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -285,7 +285,7 @@ The total number of locks.
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|float|
+|Type|float (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -316,7 +316,7 @@ Indicates the cumulative time spent waiting for successful lock acquisitions, me
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|float|
+|Type|float (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -347,7 +347,7 @@ Indicates the total number of locks that have been acquired after waiting.
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|float|
+|Type|float (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -377,7 +377,7 @@ The category of the wait operation.
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|nvarchar(128)|
+|Type|nvarchar(128) (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|

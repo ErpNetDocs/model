@@ -15,7 +15,7 @@ Applications performance statistics dynamic management view. Entity: Dmv_Apps_Pe
 |[Busy_Time_Hours_Per_Day](#busy_time_hours_per_day)|`float` |Busy time in percentage per day|
 |[Busy_Time_Percentage](#busy_time_percentage)|`float` |Busy time in percentage|
 |[Requests](#requests)|`float` |The number of requests per minute the application has made to the server|
-|[Statistics_Since](#statistics_since)|`datetime` |The date and time since when the statistics are collected|
+|[Statistics_Since](#statistics_since)|`datetime` |The date and time (in UTC) since when the statistics are collected|
 
 ## Columns
 
@@ -43,7 +43,7 @@ The name of the application that executes the operation
 |Sortable|yes|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|nvarchar(64)|
+|Type|nvarchar(64) (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -53,7 +53,7 @@ The name of the application that executes the operation
 
 | Filter Type | Default | Include Nulls | Hidden by Default |
 | - | - | - | - |
-|Equals|`NULL`|no|no|
+|Equals|`NULL`|yes|no|
 |GreaterThanOrLessThan|None|no|no|
 
 ### Busy_Time_Hours_Per_Day
@@ -81,7 +81,7 @@ Busy time in percentage per day
 |Sortable|yes|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|float|
+|Type|float (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -155,7 +155,7 @@ The number of requests per minute the application has made to the server
 |Sortable|yes|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|float|
+|Type|float (Allows NULL)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -165,13 +165,13 @@ The number of requests per minute the application has made to the server
 
 | Filter Type | Default | Include Nulls | Hidden by Default |
 | - | - | - | - |
-|Equals|`NULL`|no|yes|
+|Equals|`NULL`|yes|yes|
 |Like|None|no|no|
 
 ### Statistics_Since
 
 
-The date and time since when the statistics are collected
+The date and time (in UTC) since when the statistics are collected
 
 | Property | Value |
 | - | - |
