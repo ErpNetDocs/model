@@ -50,7 +50,6 @@ Aggregate Tree
 | [Email](Systems.Security.Users.md#email) | string (254) __nullable__ | Unique email of the user. Can be NULL because there may be login providers that don't use emails.`Filter(multi eq;like)` `ORD` `Introduced in version 18.2` |
 | [EmailConfirmed](Systems.Security.Users.md#emailconfirmed) | boolean | Indicates whether the email address for the specified user has been verified.`Required` `Default(false)` `Filter(eq)` `ReadOnly` `Introduced in version 18.2` |
 | [IsAdmin](Systems.Security.Users.md#isadmin) | boolean | 1 if the user is administrator, otherwise 0.`Required` `Default(false)` `Filter(eq)` |
-| [LastLoginTimeUtc](Systems.Security.Users.md#lastlogintimeutc) | datetime __nullable__ | The date and time (in UTC) of the user's most recent successful sign-in. NULL when no sign-in has been recorded.`Filter(ge;le)` `ReadOnly` `Introduced in version 27.1.2.23` |
 | [LockoutEndUtc](Systems.Security.Users.md#lockoutendutc) | datetime __nullable__ | Contains the date and time (in UTC) until the user is locked. NULL when the user is not locked.`Filter(eq;ge;le;like)` `Introduced in version 18.2` |
 | [Login](Systems.Security.Users.md#login) | string (64) | The login name of the user, which is usually the email`Required` `Filter(multi eq;like)` `ORD` |
 | [Name](Systems.Security.Users.md#name) | [MultilanguageString (254)](../data-types.md#multilanguagestring) | The full name of the user`Required` `Filter(like)` |
@@ -200,16 +199,6 @@ Category: **System**
 Supported Filters: **Equals**  
 Supports Order By: **False**  
 Default Value: **False**  
-Show in UI: **ShownByDefault**  
-
-### LastLoginTimeUtc
-
-The date and time (in UTC) of the user's most recent successful sign-in. NULL when no sign-in has been recorded.`Filter(ge;le)` `ReadOnly` `Introduced in version 27.1.2.23`
-
-Type: **datetime __nullable__**  
-Category: **System**  
-Supported Filters: **GreaterThanOrLessThan**  
-Supports Order By: **False**  
 Show in UI: **ShownByDefault**  
 
 ### LockoutEndUtc
