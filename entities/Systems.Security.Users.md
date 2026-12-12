@@ -43,7 +43,7 @@ Aggregate Tree
 | ---- | ---- | --- |
 | [AccessFailedCount](Systems.Security.Users.md#accessfailedcount) | int32 | Indicates how many times the user has failed to login. May be used for locking out the user.`Required` `Default(0)` `Filter(eq;ge;le)` `Introduced in version 18.2` |
 | [Active](Systems.Security.Users.md#active) | boolean | True when the login is currently active and the user can log in.`Required` `Default(true)` `Filter(eq)` |
-| [BasicAuthenticationAllowed](Systems.Security.Users.md#basicauthenticationallowed) | boolean | If true, this user is allowed to use basic authentication. Use with caution, because basic authentication is less secure than oauth!`Required` `Default(false)` `Filter(eq)` `Introduced in version 23.1.1.35` |
+| [<s>BasicAuthenticationAllowed</s>](Systems.Security.Users.md#basicauthenticationallowed) | boolean | **OBSOLETE! Do not use!** Deprecated. This field will be removed in a future release. It controls whether an internal user can use Basic Authentication with trusted applications that allow it. Basic Authentication is discouraged. Use OAuth 2.0.`Obsolete` `Required` `Default(false)` `Filter(eq)` `Introduced in version 23.1.1.35` `Obsoleted in version 27.1.2.28` |
 | [CompanyName](Systems.Security.Users.md#companyname) | string (64) __nullable__ | Name of the company in which the user claims they are working.`Introduced in version 22.1.6.61` |
 | [CreationTimeUtc](Systems.Security.Users.md#creationtimeutc) | datetime | The date and time (in UTC), when the user was created.`Required` `Default(Now)` `Filter(ge;le)` `ReadOnly` `Introduced in version 18.2` |
 | [DefaultLanguage](Systems.Security.Users.md#defaultlanguage) | string (15) __nullable__ | The preferred default language of the user for UI, notifications, etc. Null means "en=English"`Filter(eq)` `Introduced in version 25.1.0.34` |
@@ -125,7 +125,7 @@ Show in UI: **ShownByDefault**
 
 ### BasicAuthenticationAllowed
 
-If true, this user is allowed to use basic authentication. Use with caution, because basic authentication is less secure than oauth!`Required` `Default(false)` `Filter(eq)` `Introduced in version 23.1.1.35`
+**OBSOLETE! Do not use!** Deprecated. This field will be removed in a future release. It controls whether an internal user can use Basic Authentication with trusted applications that allow it. Basic Authentication is discouraged. Use OAuth 2.0.`Obsolete` `Required` `Default(false)` `Filter(eq)` `Introduced in version 23.1.1.35` `Obsoleted in version 27.1.2.28`
 
 Type: **boolean**  
 Category: **System**  

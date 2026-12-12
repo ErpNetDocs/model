@@ -37,7 +37,7 @@ Aggregate Tree
 | ---- | ---- | --- |
 | [ApplicationSecretHash](Systems.Security.TrustedApplications.md#applicationsecrethash) | string (250) __nullable__ | Hash of the secret of the client application. The secret is used when the client application needs to authorize itself in front of the identity provider.`Introduced in version 20.1` |
 | [ApplicationUri](Systems.Security.TrustedApplications.md#applicationuri) | string (254) | Application globally unique Uri in reverse host name format. For example: "com.manufacturer/app".`Required` `Filter(eq)` `ORD` |
-| [BasicAuthenticationAllowed](Systems.Security.TrustedApplications.md#basicauthenticationallowed) | boolean | If true, this application allows login with user name and password. When a client application uses basic authentication it must provide the application uri along with user name and password. Use with caution, because basic authentication is less secure than oauth! If a user is specified in System User, the basic authentication is allowed only for this user.`Required` `Default(false)` `Filter(eq)` |
+| [<s>BasicAuthenticationAllowed</s>](Systems.Security.TrustedApplications.md#basicauthenticationallowed) | boolean | **OBSOLETE! Do not use!** If selected, internal users with the required permissions can use Basic Authentication with this trusted application. This field is deprecated and will be removed in a future release. Use OAuth, as Basic Authentication is less secure.`Obsolete` `Required` `Default(false)` `Filter(eq)` `Obsoleted in version 27.1.2.28` |
 | [ClientType](Systems.Security.TrustedApplications.md#clienttype) | [ClientType](Systems.Security.TrustedApplications.md#clienttype) | Specifies the client type, according to RFC 6749, e.g. the confidentiality of the client app. P=Public (e.g. browser or native app); C=Confidential (e.g. web server app).`Required` `Default(&quot;C&quot;)` `Introduced in version 20.1` |
 | [CreationTimeUtc](Systems.Security.TrustedApplications.md#creationtimeutc) | datetime | Date and time (in UTC) when the application was registered.`Required` `Default(NowUtc)` `Filter(eq;ge;le)` `ReadOnly` |
 | [ImpersonateAsCommunity<br />UserAllowed](Systems.Security.TrustedApplications.md#impersonateascommunityuserallowed) | boolean | Allows the application to request login from external users and operate on their behalf.`Required` `Default(false)` `Filter(eq)` |
@@ -105,7 +105,7 @@ Show in UI: **ShownByDefault**
 
 ### BasicAuthenticationAllowed
 
-If true, this application allows login with user name and password. When a client application uses basic authentication it must provide the application uri along with user name and password. Use with caution, because basic authentication is less secure than oauth! If a user is specified in System User, the basic authentication is allowed only for this user.`Required` `Default(false)` `Filter(eq)`
+**OBSOLETE! Do not use!** If selected, internal users with the required permissions can use Basic Authentication with this trusted application. This field is deprecated and will be removed in a future release. Use OAuth, as Basic Authentication is less secure.`Obsolete` `Required` `Default(false)` `Filter(eq)` `Obsoleted in version 27.1.2.28`
 
 Type: **boolean**  
 Category: **System**  
