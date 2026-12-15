@@ -31,6 +31,7 @@ An [aggregate](https://docs.erp.net/tech/advanced/concepts/aggregates.html) is a
 Aggregate Tree  
 * [Projects.Agile.Projects](Projects.Agile.Projects.md)  
   * [Projects.Agile.ProjectStakeholders](Projects.Agile.ProjectStakeholders.md)  
+  * [Projects.Agile.ProjectTeamMembers](Projects.Agile.ProjectTeamMembers.md)  
 
 ## Attributes
 
@@ -77,6 +78,7 @@ Aggregate Tree
 | Name | Type | Description |
 | ---- | ---- | --- |
 | Stakeholders | [ProjectStakeholders](Projects.Agile.ProjectStakeholders.md) | List of `ProjectStakeholder`(Projects.Agile.ProjectStakeholders.md) child objects, based on the `Projects.Agile.ProjectStakeholder.Project`(Projects.Agile.ProjectStakeholders.md#project) back reference 
+| TeamMembers | [ProjectTeamMembers](Projects.Agile.ProjectTeamMembers.md) | List of `ProjectTeamMember`(Projects.Agile.ProjectTeamMembers.md) child objects, based on the `Projects.Agile.ProjectTeamMember.Project`(Projects.Agile.ProjectTeamMembers.md#project) back reference 
 
 
 ## Attribute Details

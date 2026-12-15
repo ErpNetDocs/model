@@ -14,8 +14,9 @@ Introduced In Version: 27.1.2.23
 API access:  ReadWrite  
 
 ## Visualization
-Display Format: {Id}: {ProjectId}  
-Search Members:   
+Display Format: {Project.Name:T}  
+Search Members: Project.Name  
+Name Member: Project.Name  
 Category:  Definitions  
 Show in UI:  ShownByDefault  
 
@@ -26,23 +27,25 @@ Max level:  4 - Track object attribute and blob changes
 ## Aggregate
 An [aggregate](https://docs.erp.net/tech/advanced/concepts/aggregates.html) is a cluster of domain objects that can be treated as a single unit.  
 
-Aggregate Tree  
-* [Projects.Agile.ProjectTeamMembers](Projects.Agile.ProjectTeamMembers.md)  
+Aggregate Parent:  
+[Projects.Agile.Projects](Projects.Agile.Projects.md)  
+Aggregate Root:  
+[Projects.Agile.Projects](Projects.Agile.Projects.md)  
 
 ## Attributes
 
 | Name | Type | Description |
 | ---- | ---- | --- |
-| [IsDefault](Projects.Agile.ProjectTeamMembers.md#isdefault) | boolean | Indicates whether this user is the preferred automatic assignee when multiple users have the same role in the specified project and project area. `Required` `Default(false)` `Filter(eq)` |
+| [IsDefault](Projects.Agile.ProjectTeamMembers.md#isdefault) | boolean | Indicates whether this user is the preferred automatic assignee when multiple users have the same role in the specified project and project area.`Required` `Default(false)` `Filter(eq)` |
 
 ## References
 
 | Name | Type | Description |
 | ---- | ---- | --- |
-| [Project](Projects.Agile.ProjectTeamMembers.md#project) | [Projects](Projects.Agile.Projects.md) | The project for which the team member assignment applies. `Required` `Filter(multi eq)` |
-| [ProjectArea](Projects.Agile.ProjectTeamMembers.md#projectarea) | [ProjectAreas](Projects.Agile.ProjectAreas.md) (nullable) | The project area to which the assignment applies. null means that the assignment applies to the whole project. `Filter(multi eq)` |
-| [TeamRole](Projects.Agile.ProjectTeamMembers.md#teamrole) | [TeamRoles](Projects.Agile.TeamRoles.md) | The operational role performed by the user. `Required` `Filter(multi eq)` |
-| [User](Projects.Agile.ProjectTeamMembers.md#user) | [Users](Systems.Security.Users.md) | The user who performs the assigned team role. `Required` `Filter(multi eq)` |
+| [Project](Projects.Agile.ProjectTeamMembers.md#project) | [Projects](Projects.Agile.Projects.md) | The project for which the team member assignment applies. |
+| [ProjectArea](Projects.Agile.ProjectTeamMembers.md#projectarea) | [ProjectAreas](Projects.Agile.ProjectAreas.md) (nullable) | The project area to which the assignment applies. null means that the assignment applies to the whole project. |
+| [TeamRole](Projects.Agile.ProjectTeamMembers.md#teamrole) | [TeamRoles](Projects.Agile.TeamRoles.md) | The operational role performed by the user. |
+| [User](Projects.Agile.ProjectTeamMembers.md#user) | [Users](Systems.Security.Users.md) | The user who performs the assigned team role. |
 
 
 ## System Attributes
@@ -51,10 +54,6 @@ Aggregate Tree
 | ---- | ---- | --- |
 | [Id](Projects.Agile.ProjectTeamMembers.md#id) | guid |  |
 | [ObjectVersion](Projects.Agile.ProjectTeamMembers.md#objectversion) | int32 | The latest version of the extensible data object for the aggregate root for the time the object is loaded from the database. Can be used for optimistic locking. |
-| [ExternalId](Projects.Agile.ProjectTeamMembers.md#externalid) | string | The id of the object, when it is imported/synchronized with external system. Used by sync apps to identify the object in external systems. [Filter(multi eq)] [ORD] [Introduced in version 24.1.0.89] |
-| [ExternalSystem](Projects.Agile.ProjectTeamMembers.md#externalsystem) | string | The name of the external system from which the object is imported/synchronized. [Filter(multi eq)] [Introduced in version 24.1.0.89] |
-| [AggregateLastUpdateTimeUtc](Projects.Agile.ProjectTeamMembers.md#aggregatelastupdatetimeutc) | datetime | The exact server time (in UTC) of the last modification of the object represented by this system object. null means that it is unknown. [Filter(ge;le)] [ORD] [Introduced in version 19.1] |
-| [AdditionalDataJson](Projects.Agile.ProjectTeamMembers.md#additionaldatajson) | string | Extensible JSON object for storing this entity&apos;s custom or optional attributes. Each application or service must store its data in a separate top-level object identified by the owning application, service, or functional domain. Applications must preserve top-level objects owned by other applications or services. Maximum length: 32,000 characters. [Introduced in version 26.3.100.4] |
 | [DisplayText](Projects.Agile.ProjectTeamMembers.md#displaytext) | string | Uses the repository DisplayTextFormat to build the display text from the attributes and references of current object. |
 
 
@@ -62,7 +61,7 @@ Aggregate Tree
 
 ### IsDefault
 
-Indicates whether this user is the preferred automatic assignee when multiple users have the same role in the specified project and project area. `Required` `Default(false)` `Filter(eq)`
+Indicates whether this user is the preferred automatic assignee when multiple users have the same role in the specified project and project area.`Required` `Default(false)` `Filter(eq)`
 
 Type: **boolean**  
 Category: **System**  
@@ -90,46 +89,6 @@ Supported Filters: **NotFilterable**
 Supports Order By: ****  
 Show in UI: **HiddenByDefault**  
 
-### ExternalId
-
-The id of the object, when it is imported/synchronized with external system. Used by sync apps to identify the object in external systems. [Filter(multi eq)] [ORD] [Introduced in version 24.1.0.89]
-
-Type: **string**  
-Category: **Extensible Data Object**  
-Supported Filters: **NotFilterable**  
-Supports Order By: ****  
-Show in UI: **HiddenByDefault**  
-
-### ExternalSystem
-
-The name of the external system from which the object is imported/synchronized. [Filter(multi eq)] [Introduced in version 24.1.0.89]
-
-Type: **string**  
-Category: **Extensible Data Object**  
-Supported Filters: **NotFilterable**  
-Supports Order By: ****  
-Show in UI: **HiddenByDefault**  
-
-### AggregateLastUpdateTimeUtc
-
-The exact server time (in UTC) of the last modification of the object represented by this system object. null means that it is unknown. [Filter(ge;le)] [ORD] [Introduced in version 19.1]
-
-Type: **datetime**  
-Category: **Extensible Data Object**  
-Supported Filters: **NotFilterable**  
-Supports Order By: ****  
-Show in UI: **HiddenByDefault**  
-
-### AdditionalDataJson
-
-Extensible JSON object for storing this entity&apos;s custom or optional attributes. Each application or service must store its data in a separate top-level object identified by the owning application, service, or functional domain. Applications must preserve top-level objects owned by other applications or services. Maximum length: 32,000 characters. [Introduced in version 26.3.100.4]
-
-Type: **string**  
-Category: **Extensible Data Object**  
-Supported Filters: **NotFilterable**  
-Supports Order By: ****  
-Show in UI: **HiddenByDefault**  
-
 ### DisplayText
 
 Uses the repository DisplayTextFormat to build the display text from the attributes and references of current object.
@@ -145,17 +104,18 @@ Show in UI: **HiddenByDefault**
 
 ### Project
 
-The project for which the team member assignment applies. `Required` `Filter(multi eq)`
+The project for which the team member assignment applies.
 
 Type: **[Projects](Projects.Agile.Projects.md)**  
 Indexed: **True**  
 Category: **System**  
 Supported Filters: **Equals, EqualsIn**  
+[Filterable Reference](https://docs.erp.net/dev/domain-api/filterable-references.html): **True**  
 Show in UI: **ShownByDefault**  
 
 ### ProjectArea
 
-The project area to which the assignment applies. null means that the assignment applies to the whole project. `Filter(multi eq)`
+The project area to which the assignment applies. null means that the assignment applies to the whole project.
 
 Type: **[ProjectAreas](Projects.Agile.ProjectAreas.md) (nullable)**  
 Indexed: **True**  
@@ -165,7 +125,7 @@ Show in UI: **ShownByDefault**
 
 ### TeamRole
 
-The operational role performed by the user. `Required` `Filter(multi eq)`
+The operational role performed by the user.
 
 Type: **[TeamRoles](Projects.Agile.TeamRoles.md)**  
 Indexed: **True**  
@@ -175,7 +135,7 @@ Show in UI: **ShownByDefault**
 
 ### User
 
-The user who performs the assigned team role. `Required` `Filter(multi eq)`
+The user who performs the assigned team role.
 
 Type: **[Users](Systems.Security.Users.md)**  
 Indexed: **True**  

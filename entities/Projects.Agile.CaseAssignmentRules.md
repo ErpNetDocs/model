@@ -52,6 +52,7 @@ Aggregate Tree
 | [ProjectArea](Projects.Agile.CaseAssignmentRules.md#projectarea) | [ProjectAreas](Projects.Agile.ProjectAreas.md) (nullable) | The project area to which the rule applies. NULL means the rule applies to all project areas. |
 | [ProjectMilestone](Projects.Agile.CaseAssignmentRules.md#projectmilestone) | [ProjectMilestones](Projects.Agile.ProjectMilestones.md) (nullable) | The project milestone to which the rule applies. NULL means the rule applies to all milestones. |
 | [StakeholderParty](Projects.Agile.CaseAssignmentRules.md#stakeholderparty) | [Parties](General.Contacts.Parties.md) (nullable) | The stakeholder party to which the rule applies. NULL means the rule applies to all parties. |
+| [TeamRole](Projects.Agile.CaseAssignmentRules.md#teamrole) | [TeamRoles](Projects.Agile.TeamRoles.md) (nullable) | The role used when  AssignmentKind is TeamRole. |
 | [UserState](Projects.Agile.CaseAssignmentRules.md#userstate) | [UserStates](Projects.Agile.UserStates.md) (nullable) | The user state to which the rule applies. NULL means the rule applies to all user states. |
 
 
@@ -86,6 +87,7 @@ Allowed Values (Projects.Agile.CaseAssignmentRulesRepository.AssignmentKind Enum
 | CaseOwner | Case Owner. Stored as 'COW'. <br /> Database Value: 'COW' <br /> Model Value: 2 <br /> Domain API Value: 'CaseOwner' |
 | CurrentUser | Current User. Stored as 'CUS'. <br /> Database Value: 'CUS' <br /> Model Value: 3 <br /> Domain API Value: 'CurrentUser' |
 | SpecificUser | Specific User. Stored as 'SUS'. <br /> Database Value: 'SUS' <br /> Model Value: 4 <br /> Domain API Value: 'SpecificUser' |
+| TeamRole | Team Role. Stored as 'TRL'. <br /> Database Value: 'TRL' <br /> Model Value: 5 <br /> Domain API Value: 'TeamRole' |
 
 Supported Filters: **Equals, Like, EqualsIn**  
 Supports Order By: **False**  
@@ -317,6 +319,15 @@ Show in UI: **ShownByDefault**
 The stakeholder party to which the rule applies. NULL means the rule applies to all parties.
 
 Type: **[Parties](General.Contacts.Parties.md) (nullable)**  
+Category: **System**  
+Supported Filters: **Equals, EqualsIn**  
+Show in UI: **ShownByDefault**  
+
+### TeamRole
+
+The role used when  AssignmentKind is TeamRole.
+
+Type: **[TeamRoles](Projects.Agile.TeamRoles.md) (nullable)**  
 Category: **System**  
 Supported Filters: **Equals, EqualsIn**  
 Show in UI: **ShownByDefault**  
