@@ -36,6 +36,7 @@ Aggregate Tree
 
 | Name | Type | Description |
 | ---- | ---- | --- |
+| [ActualEndDate](Projects.Agile.Projects.md#actualenddate) | date __nullable__ | The date on which the project actually ended.`Filter(eq;ge;le)` `Introduced in version 27.1.2.28` |
 | [ConsiderWipLimit](Projects.Agile.Projects.md#considerwiplimit) | int32 __nullable__ | When set, specifies the work-in-progress (WIP) limit. The limit is for number of cases, which can progress to CONSIDER state.`Filter(eq;ge;le)` `Introduced in version 25.1.1.38` |
 | [Description](Projects.Agile.Projects.md#description) | [MultilanguageString (254)](../data-types.md#multilanguagestring) __nullable__ | Description of the project.`Filter(like)` `Introduced in version 25.1.1.48` |
 | [InProgressWipLimit](Projects.Agile.Projects.md#inprogresswiplimit) | int32 __nullable__ | When set, specifies the work-in-progress (WIP) limit. The limit is for number of cases, which can progress to IN PROGRESS state.`Filter(eq;ge;le)` `Introduced in version 25.1.1.38` |
@@ -43,6 +44,8 @@ Aggregate Tree
 | [IsTemplate](Projects.Agile.Projects.md#istemplate) | boolean | Specifies whether the project is template for new projects of the same type. Template projects can be managed as normal projects. Only one project can be template for any given project type. Cases and other data are copied from the template project when creating a new project.`Required` `Default(false)` `Filter(eq)` |
 | [Name](Projects.Agile.Projects.md#name) | [MultilanguageString (256)](../data-types.md#multilanguagestring) | Multi-language name of the project`Required` `Filter(like)` |
 | [ReadyWipLimit](Projects.Agile.Projects.md#readywiplimit) | int32 __nullable__ | When set, specifies the work-in-progress (WIP) limit. The limit is for number of cases, which can progress to READY state.`Filter(eq;ge;le)` `Introduced in version 25.1.1.38` |
+| [StartDate](Projects.Agile.Projects.md#startdate) | date __nullable__ | Start date of the project.`Filter(eq;ge;le)` `Introduced in version 27.1.2.28` |
+| [TargetEndDate](Projects.Agile.Projects.md#targetenddate) | date __nullable__ | The target date for completing the project.`Filter(eq;ge;le)` `Introduced in version 27.1.2.28` |
 | [<s>WipLimit</s>](Projects.Agile.Projects.md#wiplimit) | int32 __nullable__ | **OBSOLETE! Do not use!** When set, specifies the work-in-progress (WIP) limit. The limit is for number of cases, which can progress to Active state`Obsolete` `Filter(eq)` `Obsoleted in version 25.1.1.38` |
 
 ## References
@@ -77,6 +80,16 @@ Aggregate Tree
 
 
 ## Attribute Details
+
+### ActualEndDate
+
+The date on which the project actually ended.`Filter(eq;ge;le)` `Introduced in version 27.1.2.28`
+
+Type: **date __nullable__**  
+Category: **System**  
+Supported Filters: **Equals, GreaterThanOrLessThan**  
+Supports Order By: **False**  
+Show in UI: **ShownByDefault**  
 
 ### ConsiderWipLimit
 
@@ -145,6 +158,26 @@ Show in UI: **ShownByDefault**
 When set, specifies the work-in-progress (WIP) limit. The limit is for number of cases, which can progress to READY state.`Filter(eq;ge;le)` `Introduced in version 25.1.1.38`
 
 Type: **int32 __nullable__**  
+Category: **System**  
+Supported Filters: **Equals, GreaterThanOrLessThan**  
+Supports Order By: **False**  
+Show in UI: **ShownByDefault**  
+
+### StartDate
+
+Start date of the project.`Filter(eq;ge;le)` `Introduced in version 27.1.2.28`
+
+Type: **date __nullable__**  
+Category: **System**  
+Supported Filters: **Equals, GreaterThanOrLessThan**  
+Supports Order By: **False**  
+Show in UI: **ShownByDefault**  
+
+### TargetEndDate
+
+The target date for completing the project.`Filter(eq;ge;le)` `Introduced in version 27.1.2.28`
+
+Type: **date __nullable__**  
 Category: **System**  
 Supported Filters: **Equals, GreaterThanOrLessThan**  
 Supports Order By: **False**  

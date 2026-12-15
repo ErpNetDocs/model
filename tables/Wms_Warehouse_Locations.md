@@ -15,17 +15,56 @@ One physical location within a warehouse. Locations are the leaf elements of the
 
 | Name | Type | Description |
 | - | - | --- |
+|[Enterprise_Company_Id](#enterprise_company_id)|`uniqueidentifier` |Specifies the enterprise company associated with the warehouse location. Used when a single Managed Warehouse holds inventory for multiple enterprise companies, including for allocating counted quantities and reconciliation results to the appropriate company.|
 |[Location_Address](#location_address)|`nvarchar(32)` |The address of the location. Should be unique within the warehouse.|
 |[Location_Kind](#location_kind)|`nvarchar(50)` Allowed: `MovableContainer`, `Other`, `AttachedContainer`|Specifies the functional kind of the warehouse location. The value can be used to determine how the location is handled within warehouse processes and operations.|
 |[Notes](#notes)|`nvarchar(max)` ||
 |[Related_Document_Id](#related_document_id)|`uniqueidentifier` Readonly|Specifies the document for which the current contents of the warehouse location are being collected or temporarily held. The value is populated during warehouse order execution using the related source or parent document associated with the operation.|
 |[Related_Party_Id](#related_party_id)|`uniqueidentifier` Readonly|Specifies the party associated with the current contents of the warehouse location. The value is populated during warehouse order execution based on the party related to the processed document.|
 |[Row_Version](#row_version)|`timestamp` ||
+|[Store_Id](#store_id)|`uniqueidentifier` |Specifies the accounting store associated with the warehouse location. Used when a single Managed Warehouse serves multiple accounting stores, including for allocating counted quantities and reconciliation results to the appropriate store.|
 |[Warehouse_Id](#warehouse_id)|`uniqueidentifier` |The warehouse containing the location.|
 |[Warehouse_Location_Id](#warehouse_location_id)|`uniqueidentifier` `PK`||
 |[Warehouse_Zone_Id](#warehouse_zone_id)|`uniqueidentifier` |The zone, which contains the location.|
 
 ## Columns
+
+### Enterprise_Company_Id
+
+
+Specifies the enterprise company associated with the warehouse location. Used when a single Managed Warehouse holds inventory for multiple enterprise companies, including for allocating counted quantities and reconciliation results to the appropriate company.
+
+| Property | Value |
+| - | - |
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|None|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|-1|
+|Order|2147483647|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|no|
+|Referenced Table|[Gen_Enterprise_Companies](Gen_Enterprise_Companies.md)|
+|RTF|no|
+|Sortable|no|
+|Summary Type|None|
+|Supports EQUALS_IN|yes|
+|Type|uniqueidentifier (Allows NULL)|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### Enterprise_Company_Id - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|yes|no|
 
 ### Location_Address
 
@@ -228,6 +267,43 @@ Specifies the party associated with the current contents of the warehouse locati
 |UI Width|Medium|
 |User Login|no|
 |Visible|no|
+
+### Store_Id
+
+
+Specifies the accounting store associated with the warehouse location. Used when a single Managed Warehouse serves multiple accounting stores, including for allocating counted quantities and reconciliation results to the appropriate store.
+
+| Property | Value |
+| - | - |
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|None|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|-1|
+|Order|2147483647|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|no|
+|Referenced Table|[Inv_Stores](Inv_Stores.md)|
+|RTF|no|
+|Sortable|no|
+|Summary Type|None|
+|Supports EQUALS_IN|yes|
+|Type|uniqueidentifier (Allows NULL)|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### Store_Id - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|yes|no|
 
 ### Warehouse_Id
 

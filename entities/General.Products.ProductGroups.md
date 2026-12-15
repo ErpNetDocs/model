@@ -226,7 +226,7 @@ Front-End Recalc Expressions:
 The picture of the product group
 
 Type: **byte[] __nullable__**  
-Category: **System**  
+Category: **Delay Loaded Attributes**  
 Supported Filters: **NotFilterable**  
 Supports Order By: **False**  
 Show in UI: **ShownByDefault**  

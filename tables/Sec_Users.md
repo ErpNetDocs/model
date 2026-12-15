@@ -13,7 +13,7 @@ User logins. Entity: Sec_Users
 | - | - | --- |
 |[Access_Failed_Count](#access_failed_count)|`int` |Indicates how many times the user has failed to login. May be used for locking out the user.|
 |[Active](#active)|`bit` |True when the login is currently active and the user can log in.|
-|[Basic_Authentication_Allowed](#basic_authentication_allowed)|`bit` |If true, this user is allowed to use basic authentication. Use with caution, because basic authentication is less secure than oauth!|
+|[Basic_Authentication_Allowed](#basic_authentication_allowed)|`bit` |Deprecated. This field will be removed in a future release. It controls whether an internal user can use Basic Authentication with trusted applications that allow it. Basic Authentication is discouraged. Use OAuth 2.0.|
 |[Company_Name](#company_name)|`nvarchar(64)` |Name of the company in which the user claims they are working.|
 |[Creation_Time_Utc](#creation_time_utc)|`datetime` Readonly|The date and time (in UTC), when the user was created.|
 |[Default_Language](#default_language)|`nvarchar(15)` |The preferred default language of the user for UI, notifications, etc. Null means "en=English"|
@@ -119,7 +119,7 @@ True when the login is currently active and the user can log in.
 ### Basic_Authentication_Allowed
 
 
-If true, this user is allowed to use basic authentication. Use with caution, because basic authentication is less secure than oauth!
+Deprecated. This field will be removed in a future release. It controls whether an internal user can use Basic Authentication with trusted applications that allow it. Basic Authentication is discouraged. Use OAuth 2.0.
 
 | Property | Value |
 | - | - |

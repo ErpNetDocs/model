@@ -35,7 +35,7 @@ Aggregate Tree
 | Name | Type | Description |
 | ---- | ---- | --- |
 | [EditPeriodDays](Systems.Security.Groups.md#editperioddays) | int32 __nullable__ | The number of days before which the documents can not be corrected, released or voided |
-| [GroupType](Systems.Security.Groups.md#grouptype) | [GroupType](Systems.Security.Groups.md#grouptype) | Group type. G=Normal user-definable group; U=System group for 1 user; A=Admin; E=Everybody`Required` `Default(&quot;G&quot;)` `Filter(eq)` `ReadOnly` |
+| [GroupType](Systems.Security.Groups.md#grouptype) | [GroupType](Systems.Security.Groups.md#grouptype) | Group type. G=Normal user-definable group; U=System group for 1 user; R=System group for 1 role; A=Admin; E=Everybody`Required` `Default(&quot;G&quot;)` `Filter(eq)` `ReadOnly` |
 | [Name](Systems.Security.Groups.md#name) | [MultilanguageString (254)](../data-types.md#multilanguagestring) | The name of this Group. `Required` `Filter(like)` `ORD` |
 | [Notes](Systems.Security.Groups.md#notes) | string (254) __nullable__ | Notes for this Group. |
 
@@ -43,6 +43,7 @@ Aggregate Tree
 
 | Name | Type | Description |
 | ---- | ---- | --- |
+| [GroupForRole](Systems.Security.Groups.md#groupforrole) | [Roles](Systems.Security.Roles.md) (nullable) | When the group is for one role, contains the role for which the group is defined, NULL otherwise. The users that have access to this role become automatically members to this group. |
 | [GroupForUser](Systems.Security.Groups.md#groupforuser) | [Users](Systems.Security.Users.md) (nullable) | When the group is for one user, contains the user for which the group is defined, NULL otherwise |
 
 
@@ -79,7 +80,7 @@ Show in UI: **ShownByDefault**
 
 ### GroupType
 
-Group type. G=Normal user-definable group; U=System group for 1 user; A=Admin; E=Everybody`Required` `Default(&quot;G&quot;)` `Filter(eq)` `ReadOnly`
+Group type. G=Normal user-definable group; U=System group for 1 user; R=System group for 1 role; A=Admin; E=Everybody`Required` `Default(&quot;G&quot;)` `Filter(eq)` `ReadOnly`
 
 Type: **[GroupType](Systems.Security.Groups.md#grouptype)**  
 Category: **System**  
@@ -93,6 +94,7 @@ Allowed Values (Systems.Security.GroupsRepository.GroupType Enum Members)
 | Administrators | Administrators value. Stored as 'A'. <br /> Database Value: 'A' <br /> Model Value: 2 <br /> Domain API Value: 'Administrators' |
 | Everybody | Everybody value. Stored as 'E'. <br /> Database Value: 'E' <br /> Model Value: 3 <br /> Domain API Value: 'Everybody' |
 | PowerUsers | PowerUsers value. Stored as 'P'. <br /> Database Value: 'P' <br /> Model Value: 4 <br /> Domain API Value: 'PowerUsers' |
+| SystemGroupForOneRole | SystemGroupForOneRole value. Stored as 'R'. <br /> Database Value: 'R' <br /> Model Value: 5 <br /> Domain API Value: 'SystemGroupForOneRole' |
 
 Supported Filters: **Equals**  
 Supports Order By: **False**  
@@ -191,6 +193,16 @@ Show in UI: **HiddenByDefault**
 
 
 ## Reference Details
+
+### GroupForRole
+
+When the group is for one role, contains the role for which the group is defined, NULL otherwise. The users that have access to this role become automatically members to this group.
+
+Type: **[Roles](Systems.Security.Roles.md) (nullable)**  
+Indexed: **True**  
+Category: **System**  
+Supported Filters: **Equals, EqualsIn**  
+Show in UI: **ShownByDefault**  
 
 ### GroupForUser
 

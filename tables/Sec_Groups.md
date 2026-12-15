@@ -12,10 +12,11 @@ Groups of users. Used for providing group access to secured data. Entity: Sec_Gr
 | Name | Type | Description |
 | - | - | --- |
 |[Edit_Period_Days](#edit_period_days)|`int` |The number of days before which the documents can not be corrected, released or voided|
+|[Group_For_Role_Id](#group_for_role_id)|`uniqueidentifier` Readonly|When Group_Type=R, contains the role for which the group is defined, NULL otherwise|
 |[Group_For_User_Id](#group_for_user_id)|`uniqueidentifier` Readonly|When Group_Type=U, contains the user for which the group is defined, NULL otherwise|
 |[Group_Id](#group_id)|`uniqueidentifier` `PK`||
 |[Group_Name](#group_name)|`nvarchar(254)` `ML`||
-|[Group_Type](#group_type)|`char(1)` Allowed: `G`, `U`, `A`, `E`, `P`, Readonly|Group type. G=Normal user-definable group; U=System group for 1 user; A=Admin; E=Everybody|
+|[Group_Type](#group_type)|`char(1)` Allowed: `G`, `U`, `A`, `E`, `P`, `R`, Readonly|Group type. G=Normal user-definable group; U=System group for 1 user; R=System group for 1 role; A=Admin; E=Everybody|
 |[Notes](#notes)|`nvarchar(254)` ||
 |[Row_Version](#row_version)|`timestamp` ||
 
@@ -50,6 +51,43 @@ The number of days before which the documents can not be corrected, released or 
 |UI Width|Medium|
 |User Login|no|
 |Visible|yes|
+
+### Group_For_Role_Id
+
+
+When Group_Type=R, contains the role for which the group is defined, NULL otherwise
+
+| Property | Value |
+| - | - |
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|None|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|-1|
+|Order|2147483647|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|yes|
+|Referenced Table|[Wf_Roles](Wf_Roles.md)|
+|RTF|no|
+|Sortable|no|
+|Summary Type|None|
+|Supports EQUALS_IN|yes|
+|Type|uniqueidentifier (Allows NULL)|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### Group_For_Role_Id - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|yes|no|
 
 ### Group_For_User_Id
 
@@ -158,11 +196,11 @@ When Group_Type=U, contains the user for which the group is defined, NULL otherw
 ### Group_Type
 
 
-Group type. G=Normal user-definable group; U=System group for 1 user; A=Admin; E=Everybody
+Group type. G=Normal user-definable group; U=System group for 1 user; R=System group for 1 role; A=Admin; E=Everybody
 
 | Property | Value |
 | - | - |
-|Allowed Values|`G`, `U`, `A`, `E`, `P`|
+|Allowed Values|`G`, `U`, `A`, `E`, `P`, `R`|
 |Auto Complete|no|
 |Data Filter|no|
 |Default Value|G|
