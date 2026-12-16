@@ -1549,6 +1549,8 @@
       href: Systems.Security.TrustedApplications.md
     - name: UserAccessKeys
       href: Systems.Security.UserAccessKeys.md
+    - name: UserCredentials
+      href: Systems.Security.UserCredentials.md
     - name: UserDevices
       href: Systems.Security.UserDevices.md
     - name: UserGroups

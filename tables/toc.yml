@@ -1316,6 +1316,8 @@
     href: Sec_Trusted_Applications.md
   - name: Sec_User_Access_Keys
     href: Sec_User_Access_Keys.md
+  - name: Sec_User_Credentials
+    href: Sec_User_Credentials.md
   - name: Sec_User_Devices
     href: Sec_User_Devices.md
   - name: Sec_User_Groups

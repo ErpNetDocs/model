@@ -7,6 +7,10 @@ Entity: [Projects.Agile.ProjectTeamMembers](~/entities/Projects.Agile.ProjectTea
 
 Defines the users participating in projects and the operational roles they perform. Each row assigns a user to a team role for a project, optionally limited to a specific project area. Entity: Apm_Project_Team_Members (Introduced in version 27.1.2.23)
 
+## Owner Tables Hierarchy
+
+* [Apm_Projects](Apm_Projects.md)
+
 ## Summary
 
 | Name | Type | Description |
@@ -109,7 +113,7 @@ The project for which the team member assignment applies.
 |Is Entity Name|no|
 |Max Length|-1|
 |Order|1|
-|Ownership Reference|no|
+|Ownership Reference|yes|
 |Pasword|no|
 |Picture|no|
 |Primary Key|no|

@@ -12,7 +12,7 @@ Contains rules for automatically assigning cases to users based on the values of
 | Name | Type | Description |
 | - | - | --- |
 |[Assign_To_User_Id](#assign_to_user_id)|`uniqueidentifier` |The user who will be automatically assigned to the case when the rule conditions are matched.|
-|[Assignment_Kind](#assignment_kind)|`char(3)` Allowed: `ARS`, `PRS`, `COW`, `CUS`, `SUS`|Specifies the logic for determining who should be assigned to the case. If 'Specific User' is selected, the user specified in the 'Assign To User' field will be assigned. Otherwise, the assignee is determined based on predefined users responsible for the project, project area, case, and others.|
+|[Assignment_Kind](#assignment_kind)|`char(3)` Allowed: `ARS`, `PRS`, `COW`, `CUS`, `SUS`, `TRL`|Specifies the logic for determining who should be assigned to the case. If 'Specific User' is selected, the user specified in the 'Assign To User' field will be assigned. Otherwise, the assignee is determined based on predefined users responsible for the project, project area, case, and others.|
 |[Case_Assignment_Rule_Id](#case_assignment_rule_id)|`uniqueidentifier` `PK`||
 |[Case_Category_Id](#case_category_id)|`uniqueidentifier` |The case category to which the rule applies. NULL means the rule applies to all categories.|
 |[From_Date](#from_date)|`date` |Starting date of rule validity. NULL means no from date restriction.|
@@ -26,6 +26,7 @@ Contains rules for automatically assigning cases to users based on the values of
 |[Rule_No](#rule_no)|`int` |Consecutive number of the rule.|
 |[Stakeholder_Party_Id](#stakeholder_party_id)|`uniqueidentifier` |The stakeholder party to which the rule applies. NULL means the rule applies to all parties.|
 |[System_State](#system_state)|`char(1)` Allowed: `1`, `2`, `3`, `4`, `5`, `6`, `7`|The system state to which the rule applies. NULL means the rule applies to all user states.|
+|[Team_Role_Id](#team_role_id)|`uniqueidentifier` |The role used when  AssignmentKind is TeamRole.|
 |[To_Date](#to_date)|`date` |Ending date (inclusive) of rule validity. NULL means that the rule is valid forever.|
 |[User_State_Id](#user_state_id)|`uniqueidentifier` |The user state to which the rule applies. NULL means the rule applies to all user states.|
 
@@ -75,7 +76,7 @@ Specifies the logic for determining who should be assigned to the case. If 'Spec
 
 | Property | Value |
 | - | - |
-|Allowed Values|`ARS`, `PRS`, `COW`, `CUS`, `SUS`|
+|Allowed Values|`ARS`, `PRS`, `COW`, `CUS`, `SUS`, `TRL`|
 |Auto Complete|no|
 |Data Filter|no|
 |Default Value|SUS|
@@ -567,6 +568,43 @@ The system state to which the rule applies. NULL means the rule applies to all u
 |Visible|yes|
 
 #### System_State - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|yes|no|
+
+### Team_Role_Id
+
+
+The role used when  AssignmentKind is TeamRole.
+
+| Property | Value |
+| - | - |
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|None|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|-1|
+|Order|17|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|no|
+|Referenced Table|[Apm_Team_Roles](Apm_Team_Roles.md)|
+|RTF|no|
+|Sortable|no|
+|Summary Type|None|
+|Supports EQUALS_IN|yes|
+|Type|uniqueidentifier (Allows NULL)|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### Team_Role_Id - Supported Filters
 
 | Filter Type | Default | Include Nulls | Hidden by Default |
 | - | - | - | - |

@@ -629,6 +629,7 @@ The following table contains default system-specified tracking levels:
 | Systems.Security.TrustedApplicationAuthorizations | 1 - Track last changes only | 4 - Track object attribute and blob changes |
 | Systems.Security.TrustedApplications | 3 - Track object and attribute changes | 4 - Track object attribute and blob changes |
 | Systems.Security.UserAccessKeys | 1 - Track last changes only | 4 - Track object attribute and blob changes |
+| Systems.Security.UserCredentials | 1 - Track last changes only | 4 - Track object attribute and blob changes |
 | Systems.Security.UserDevices | 1 - Track last changes only | 4 - Track object attribute and blob changes |
 | Systems.Security.UserGroups | 3 - Track object and attribute changes | 4 - Track object attribute and blob changes |
 | Systems.Security.UserProviderLogins | 1 - Track last changes only | 4 - Track object attribute and blob changes |
