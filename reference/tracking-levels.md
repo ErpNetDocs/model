@@ -426,6 +426,7 @@ The following table contains default system-specified tracking levels:
 | Production.Technologies.RecipeIngredients | 1 - Track last changes only | 4 - Track object attribute and blob changes |
 | Production.Technologies.RecipeOperations | 1 - Track last changes only | 4 - Track object attribute and blob changes |
 | Production.Technologies.Recipes | 1 - Track last changes only | 4 - Track object attribute and blob changes |
+| Projects.Agile.ActivityTypes | 1 - Track last changes only | 4 - Track object attribute and blob changes |
 | Projects.Agile.CaseAssignmentRules | 1 - Track last changes only | 4 - Track object attribute and blob changes |
 | Projects.Agile.CaseCategories | 1 - Track last changes only | 4 - Track object attribute and blob changes |
 | Projects.Agile.CaseCategoryRelationships | 1 - Track last changes only | 4 - Track object attribute and blob changes |

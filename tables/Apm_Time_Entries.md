@@ -11,16 +11,55 @@ Contains entries about the time spent working on cases. Entity: Apm_Time_Entries
 
 | Name | Type | Description |
 | - | - | --- |
+|[Activity_Type_Id](#activity_type_id)|`uniqueidentifier` |Type of activity for which the time was recorded.|
 |[Case_Id](#case_id)|`uniqueidentifier` |The case for which the time is recorded.|
 |[Date](#date)|`date` |The date for which the time entry is created.|
 |[End_Time](#end_time)|`time` |The ending time of the logged work. Stored in the local time zone of the user. Empty value when the work is still in progress.|
+|[Is_Billable](#is_billable)|`bit` |Indicates whether the recorded time is billable.|
 |[Notes](#notes)|`nvarchar(max)` |Notes|
 |[Row_Version](#row_version)|`timestamp` ||
 |[Start_Time](#start_time)|`time` |The start time of the logged work. Stored in the local time zone of the user.|
 |[Time_Entry_Id](#time_entry_id)|`uniqueidentifier` `PK`||
-|[User_Id](#user_id)|`uniqueidentifier` Readonly|The user for whom the time is recorded.|
+|[User_Id](#user_id)|`uniqueidentifier` |The user for whom the time is recorded.|
 
 ## Columns
+
+### Activity_Type_Id
+
+
+Type of activity for which the time was recorded.
+
+| Property | Value |
+| - | - |
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|None|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|-1|
+|Order|9|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|no|
+|Referenced Table|[Apm_Activity_Types](Apm_Activity_Types.md)|
+|RTF|no|
+|Sortable|no|
+|Summary Type|None|
+|Supports EQUALS_IN|yes|
+|Type|uniqueidentifier (Allows NULL)|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### Activity_Type_Id - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|yes|no|
 
 ### Case_Id
 
@@ -132,6 +171,42 @@ The ending time of the logged work. Stored in the local time zone of the user. E
 | - | - | - | - |
 |Equals|`NULL`|yes|no|
 |GreaterThanOrLessThan|None|no|no|
+
+### Is_Billable
+
+
+Indicates whether the recorded time is billable.
+
+| Property | Value |
+| - | - |
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|False|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|-1|
+|Order|8|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|no|
+|RTF|no|
+|Sortable|no|
+|Summary Type|None|
+|Supports EQUALS_IN|no|
+|Type|bit|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### Is_Billable - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|no|no|
 
 ### Notes
 
@@ -287,7 +362,7 @@ The user for whom the time is recorded.
 |Pasword|no|
 |Picture|no|
 |Primary Key|no|
-|Readonly|yes|
+|Readonly|no|
 |Referenced Table|[Sec_Users](Sec_Users.md)|
 |RTF|no|
 |Sortable|no|

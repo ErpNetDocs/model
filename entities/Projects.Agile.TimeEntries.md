@@ -36,6 +36,7 @@ Aggregate Tree
 | [Date](Projects.Agile.TimeEntries.md#date) | date | The date for which the time entry is created.`Required` `Filter(eq;ge;le)` `ORD` |
 | [DurationHours](Projects.Agile.TimeEntries.md#durationhours) | decimal (0, 0) | Total duration of the logged time (in hours). [ReadOnly] |
 | [EndTime](Projects.Agile.TimeEntries.md#endtime) | time __nullable__ | The ending time of the logged work. Stored in the local time zone of the user. Empty value when the work is still in progress.`Filter(eq;ge;le)` |
+| [IsBillable](Projects.Agile.TimeEntries.md#isbillable) | boolean | Indicates whether the recorded time is billable.`Required` `Default(false)` `Filter(eq)` `Introduced in version 27.1.2.33` |
 | [Notes](Projects.Agile.TimeEntries.md#notes) | string (max) __nullable__ | Notes`Filter(like)` |
 | [StartTime](Projects.Agile.TimeEntries.md#starttime) | time | The start time of the logged work. Stored in the local time zone of the user.`Required` `Filter(eq;ge;le)` `ORD` |
 
@@ -43,6 +44,7 @@ Aggregate Tree
 
 | Name | Type | Description |
 | ---- | ---- | --- |
+| [ActivityType](Projects.Agile.TimeEntries.md#activitytype) | [ActivityTypes](Projects.Agile.ActivityTypes.md) (nullable) | Type of activity for which the time was recorded. |
 | [Case](Projects.Agile.TimeEntries.md#case) | [Cases](Projects.Agile.Cases.md) | The case for which the time is recorded. |
 | [User](Projects.Agile.TimeEntries.md#user) | [Users](Systems.Security.Users.md) | The user for whom the time is recorded. |
 
@@ -90,6 +92,17 @@ Type: **time __nullable__**
 Category: **System**  
 Supported Filters: **Equals, GreaterThanOrLessThan**  
 Supports Order By: **False**  
+Show in UI: **ShownByDefault**  
+
+### IsBillable
+
+Indicates whether the recorded time is billable.`Required` `Default(false)` `Filter(eq)` `Introduced in version 27.1.2.33`
+
+Type: **boolean**  
+Category: **System**  
+Supported Filters: **Equals**  
+Supports Order By: **False**  
+Default Value: **False**  
 Show in UI: **ShownByDefault**  
 
 ### Notes
@@ -183,6 +196,15 @@ Show in UI: **HiddenByDefault**
 
 
 ## Reference Details
+
+### ActivityType
+
+Type of activity for which the time was recorded.
+
+Type: **[ActivityTypes](Projects.Agile.ActivityTypes.md) (nullable)**  
+Category: **System**  
+Supported Filters: **Equals, EqualsIn**  
+Show in UI: **ShownByDefault**  
 
 ### Case
 

@@ -1,5 +1,6 @@
 # Apm
 
+* [Apm_Activity_Types](Apm_Activity_Types.md)
 * [Apm_Case_Assignment_Rules](Apm_Case_Assignment_Rules.md)
 * [Apm_Case_Categories](Apm_Case_Categories.md)
 * [Apm_Case_Category_Relationships](Apm_Case_Category_Relationships.md)

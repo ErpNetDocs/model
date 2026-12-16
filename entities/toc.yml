@@ -1033,6 +1033,8 @@
   - name: Agile
     href: Projects.Agile.md
     items:
+    - name: ActivityTypes
+      href: Projects.Agile.ActivityTypes.md
     - name: CaseAssignmentRules
       href: Projects.Agile.CaseAssignmentRules.md
     - name: CaseCategories

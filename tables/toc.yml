@@ -48,6 +48,8 @@
 - name: Apm
   href: Apm.md
   items:
+  - name: Apm_Activity_Types
+    href: Apm_Activity_Types.md
   - name: Apm_Case_Assignment_Rules
     href: Apm_Case_Assignment_Rules.md
   - name: Apm_Case_Categories
