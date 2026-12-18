@@ -802,6 +802,8 @@
       href: Logistics.Inventory.ScrapTypes.md
     - name: SerialNumbers
       href: Logistics.Inventory.SerialNumbers.md
+    - name: StockMovementDetails
+      href: Logistics.Inventory.StockMovementDetails.md
     - name: StockMovementsMonthlySummary
       href: Logistics.Inventory.StockMovementsMonthlySummary.md
     - name: StockMovementSummary

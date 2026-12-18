@@ -23,6 +23,7 @@ A planned task (operation) in a warehouse order. Entity: Wms_Warehouse_Order_Lin
 |[Line_Product_Type_Id](#line_product_type_id)|`uniqueidentifier` |The product type applicable to this line and the document’s enterprise company. Defaults to the type assigned to the product for that enterprise company; if no company-specific mapping exists, the product’s ProductType is used. Used to determine the accounting classification of the line.|
 |[Logistic_Unit_Id](#logistic_unit_id)|`uniqueidentifier` |Logistic unit, which should be used in the operation.|
 |[Lot_Id](#lot_id)|`uniqueidentifier` |The lot of the product, which should be used. NULL for operations, which are not lot-specific, or when any lot can be used.|
+|[Min_Expiry_Date](#min_expiry_date)|`date` |The earliest permissible expiry date of the lots that can be used to execute the warehouse order line. Only lots with an expiry date on or after the specified date are allowed. NULL means there is no minimum expiry date restriction.|
 |[Notes](#notes)|`nvarchar(max)` ||
 |[Parent_Document_Id](#parent_document_id)|`uniqueidentifier` |The document, which the current line executes. null when the current line does not execute another line.|
 |[Parent_Line_No](#parent_line_no)|`int` |The number of the line within the parent document, which the current line executes. null when the current line does not execute another line.|
@@ -302,6 +303,43 @@ The lot of the product, which should be used. NULL for operations, which are not
 | Filter Type | Default | Include Nulls | Hidden by Default |
 | - | - | - | - |
 |Equals|`NULL`|yes|no|
+
+### Min_Expiry_Date
+
+
+The earliest permissible expiry date of the lots that can be used to execute the warehouse order line. Only lots with an expiry date on or after the specified date are allowed. NULL means there is no minimum expiry date restriction.
+
+| Property | Value |
+| - | - |
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|None|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|-1|
+|Order|25|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|no|
+|RTF|no|
+|Sortable|no|
+|Summary Type|None|
+|Supports EQUALS_IN|no|
+|Type|date (Allows NULL)|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### Min_Expiry_Date - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|yes|no|
+|GreaterThanOrLessThan|None|no|no|
 
 ### Notes
 

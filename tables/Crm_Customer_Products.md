@@ -25,6 +25,8 @@ Customer Products represent the products that are contractually agreed and liste
 |[In_Store_Min_Quantity](#in_store_min_quantity)|`decimal(10, 3)` |Minimum quantity maintained by the customer. Measurement unit is Product.MeasurementUnit|
 |[In_Store_Quantity_Unit_Id](#in_store_quantity_unit_id)|`uniqueidentifier` |Location in store, like row, stand, etc.|
 |[Is_Active](#is_active)|`bit` |Indicates whether this customer product definition is active|
+|[Min_Shelf_Life_Days](#min_shelf_life_days)|`int` |The minimum number of calendar days remaining until product expiry on the date of delivery to the customer. If both days and percentage are specified, the stricter requirement applies. If both fields are NULL, the requirements defined for the customer apply.|
+|[Min_Shelf_Life_Percent](#min_shelf_life_percent)|`decimal(7, 6)` |The minimum remaining shelf life of the product on the date of delivery to the customer, expressed as a percentage of its total shelf life. If both days and percentage are specified, the stricter requirement applies. If both fields are NULL, the requirements defined for the customer apply.|
 |[Notes](#notes)|`nvarchar(254)` |Notes for the listing|
 |[OrderMultiple](#ordermultiple)|`decimal(10, 3)` |Determines the step when the system offers a quantity to order|
 |[Product_Id](#product_id)|`uniqueidentifier` |The product, which is listed for the customer|
@@ -394,6 +396,81 @@ Indicates whether this customer product definition is active
 | Filter Type | Default | Include Nulls | Hidden by Default |
 | - | - | - | - |
 |Equals|`True`|no|no|
+
+### Min_Shelf_Life_Days
+
+
+The minimum number of calendar days remaining until product expiry on the date of delivery to the customer. If both days and percentage are specified, the stricter requirement applies. If both fields are NULL, the requirements defined for the customer apply.
+
+| Property | Value |
+| - | - |
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|None|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|-1|
+|Order|2147483647|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|no|
+|RTF|no|
+|Sortable|no|
+|Summary Type|None|
+|Supports EQUALS_IN|no|
+|Type|int (Allows NULL)|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### Min_Shelf_Life_Days - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|yes|no|
+|GreaterThanOrLessThan|None|no|no|
+
+### Min_Shelf_Life_Percent
+
+
+The minimum remaining shelf life of the product on the date of delivery to the customer, expressed as a percentage of its total shelf life. If both days and percentage are specified, the stricter requirement applies. If both fields are NULL, the requirements defined for the customer apply.
+
+| Property | Value |
+| - | - |
+|Attributes|IsPercent|
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|None|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|-1|
+|Order|2147483647|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|no|
+|RTF|no|
+|Sortable|no|
+|Summary Type|None|
+|Supports EQUALS_IN|no|
+|Type|decimal(7, 6) (Allows NULL)|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### Min_Shelf_Life_Percent - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|yes|no|
+|GreaterThanOrLessThan|None|no|no|
 
 ### Notes
 

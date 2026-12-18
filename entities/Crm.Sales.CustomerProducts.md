@@ -54,6 +54,8 @@ Aggregate Root:
 | [InStoreMaxQuantity](Crm.Sales.CustomerProducts.md#instoremaxquantity) | [Quantity (10, 3)](../data-types.md#quantity) __nullable__ | Maximum quantity maintained by the customer. Measurement unit is Product.MeasurementUnit`Unit: InStoreQuantityUnit` `Filter(eq;ge;le)` |
 | [InStoreMinQuantity](Crm.Sales.CustomerProducts.md#instoreminquantity) | [Quantity (10, 3)](../data-types.md#quantity) __nullable__ | Minimum quantity maintained by the customer. Measurement unit is Product.MeasurementUnit`Unit: InStoreQuantityUnit` `Filter(eq;ge;le)` |
 | [IsActive](Crm.Sales.CustomerProducts.md#isactive) | boolean | Indicates whether this customer product definition is active`Required` `Default(true)` `Filter(eq)` |
+| [MinShelfLifeDays](Crm.Sales.CustomerProducts.md#minshelflifedays) | int32 __nullable__ | The minimum number of calendar days remaining until product expiry on the date of delivery to the customer. If both days and percentage are specified, the stricter requirement applies. If both fields are NULL, the requirements defined for the customer apply.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35` |
+| [MinShelfLifePercent](Crm.Sales.CustomerProducts.md#minshelflifepercent) | decimal (7, 6) __nullable__ | The minimum remaining shelf life of the product on the date of delivery to the customer, expressed as a percentage of its total shelf life. If both days and percentage are specified, the stricter requirement applies. If both fields are NULL, the requirements defined for the customer apply.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35` |
 | [Notes](Crm.Sales.CustomerProducts.md#notes) | string (254) __nullable__ | Notes for the listing |
 | [OrderMultiple](Crm.Sales.CustomerProducts.md#ordermultiple) | [Quantity (10, 3)](../data-types.md#quantity) __nullable__ | Determines the step when the system offers a quantity to order`Unit: InStoreQuantityUnit` `Filter(eq;ge;le)` |
 | [ToDate](Crm.Sales.CustomerProducts.md#todate) | date __nullable__ | The final date of the listing. NULL when the final date is unknown`Filter(eq;ge;le)` |
@@ -130,6 +132,26 @@ Category: **System**
 Supported Filters: **Equals**  
 Supports Order By: **False**  
 Default Value: **True**  
+Show in UI: **ShownByDefault**  
+
+### MinShelfLifeDays
+
+The minimum number of calendar days remaining until product expiry on the date of delivery to the customer. If both days and percentage are specified, the stricter requirement applies. If both fields are NULL, the requirements defined for the customer apply.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35`
+
+Type: **int32 __nullable__**  
+Category: **System**  
+Supported Filters: **Equals, GreaterThanOrLessThan**  
+Supports Order By: **False**  
+Show in UI: **ShownByDefault**  
+
+### MinShelfLifePercent
+
+The minimum remaining shelf life of the product on the date of delivery to the customer, expressed as a percentage of its total shelf life. If both days and percentage are specified, the stricter requirement applies. If both fields are NULL, the requirements defined for the customer apply.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35`
+
+Type: **decimal (7, 6) __nullable__**  
+Category: **System**  
+Supported Filters: **Equals, GreaterThanOrLessThan**  
+Supports Order By: **False**  
 Show in UI: **ShownByDefault**  
 
 ### Notes
