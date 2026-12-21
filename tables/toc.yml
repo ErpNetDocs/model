@@ -48,6 +48,8 @@
 - name: Apm
   href: Apm.md
   items:
+  - name: Apm_Activity_Types
+    href: Apm_Activity_Types.md
   - name: Apm_Case_Assignment_Rules
     href: Apm_Case_Assignment_Rules.md
   - name: Apm_Case_Categories
@@ -806,6 +808,8 @@
     href: Inv_Scrap_Types.md
   - name: Inv_Serial_Numbers
     href: Inv_Serial_Numbers.md
+  - name: Inv_Stock_Movement_Details
+    href: Inv_Stock_Movement_Details.md
   - name: Inv_Stock_Movement_Summary
     href: Inv_Stock_Movement_Summary.md
   - name: Inv_Stock_Movements_Monthly_Summary

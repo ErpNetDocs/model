@@ -20,6 +20,7 @@ uid: Logistics.Inventory
 - [Reconciliations](Logistics.Inventory.Reconciliations.md)  
 - [ScrapTypes](Logistics.Inventory.ScrapTypes.md)  
 - [SerialNumbers](Logistics.Inventory.SerialNumbers.md)  
+- [StockMovementDetails](Logistics.Inventory.StockMovementDetails.md)  
 - [StockMovementsMonthlySummary](Logistics.Inventory.StockMovementsMonthlySummary.md)  
 - [StockMovementSummary](Logistics.Inventory.StockMovementSummary.md)  
 - [StoreBins](Logistics.Inventory.StoreBins.md)  

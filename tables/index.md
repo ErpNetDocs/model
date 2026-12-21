@@ -26,6 +26,7 @@
 
 ## [Apm](Apm.md)
 
+* [Apm_Activity_Types](Apm_Activity_Types.md)
 * [Apm_Case_Assignment_Rules](Apm_Case_Assignment_Rules.md)
 * [Apm_Case_Categories](Apm_Case_Categories.md)
 * [Apm_Case_Category_Relationships](Apm_Case_Category_Relationships.md)
@@ -432,6 +433,7 @@
 * [Inv_Requisition_Plan](Inv_Requisition_Plan.md)
 * [Inv_Scrap_Types](Inv_Scrap_Types.md)
 * [Inv_Serial_Numbers](Inv_Serial_Numbers.md)
+* [Inv_Stock_Movement_Details](Inv_Stock_Movement_Details.md)
 * [Inv_Stock_Movement_Summary](Inv_Stock_Movement_Summary.md)
 * [Inv_Stock_Movements_Monthly_Summary](Inv_Stock_Movements_Monthly_Summary.md)
 * [Inv_Store_Bins](Inv_Store_Bins.md)

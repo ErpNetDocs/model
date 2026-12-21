@@ -802,6 +802,8 @@
       href: Logistics.Inventory.ScrapTypes.md
     - name: SerialNumbers
       href: Logistics.Inventory.SerialNumbers.md
+    - name: StockMovementDetails
+      href: Logistics.Inventory.StockMovementDetails.md
     - name: StockMovementsMonthlySummary
       href: Logistics.Inventory.StockMovementsMonthlySummary.md
     - name: StockMovementSummary
@@ -1033,6 +1035,8 @@
   - name: Agile
     href: Projects.Agile.md
     items:
+    - name: ActivityTypes
+      href: Projects.Agile.ActivityTypes.md
     - name: CaseAssignmentRules
       href: Projects.Agile.CaseAssignmentRules.md
     - name: CaseCategories

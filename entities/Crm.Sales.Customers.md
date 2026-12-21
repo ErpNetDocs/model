@@ -63,6 +63,8 @@ Aggregate Tree
 | [DefaultPaymentTermDays](Crm.Sales.Customers.md#defaultpaymenttermdays) | int32 | Default payment term in days when issuing documents for this customer`Required` `Default(0)` |
 | [FromDate](Crm.Sales.Customers.md#fromdate) | datetime __nullable__ | Start date of the customer relationship`Default(Today)` `Filter(ge;le)` |
 | [GracePeriodDays](Crm.Sales.Customers.md#graceperioddays) | int32 | Number of days after the payment deadline, during which the system still allows new sales orders for the customer.`Required` `Default(0)` |
+| [MinShelfLifeDays](Crm.Sales.Customers.md#minshelflifedays) | int32 __nullable__ | The minimum number of calendar days remaining until product expiry on the date of delivery to the customer. Applies when no product-specific requirement is defined. If both days and percentage are specified, the stricter requirement applies. NULL means no requirement is specified in days.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35` |
+| [MinShelfLifePercent](Crm.Sales.Customers.md#minshelflifepercent) | decimal (7, 6) __nullable__ | The minimum remaining shelf life on the date of delivery to the customer, expressed as a percentage of the product’s total shelf life. Applies when no product-specific requirement is defined. If both days and percentage are specified, the stricter requirement applies. NULL means no percentage requirement is specified.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35` |
 | [Number](Crm.Sales.Customers.md#number) | string (16) __nullable__ | Unique customer number`Filter(eq;like)` `ORD` |
 | [PersistSalesOrdersLots](Crm.Sales.Customers.md#persistsalesorderslots) | boolean | If checked, specifies that the lots set in the Sales orders for this customer, cannot be changed during the execution of the Store transactions for these Sales orders.`Required` `Default(false)` `Filter(eq)` |
 | [ThruDate](Crm.Sales.Customers.md#thrudate) | datetime __nullable__ | The date of customer relationship termination. NULL for active customers.`Filter(ge;le)` |
@@ -230,6 +232,26 @@ Category: **System**
 Supported Filters: **NotFilterable**  
 Supports Order By: **False**  
 Default Value: **0**  
+Show in UI: **ShownByDefault**  
+
+### MinShelfLifeDays
+
+The minimum number of calendar days remaining until product expiry on the date of delivery to the customer. Applies when no product-specific requirement is defined. If both days and percentage are specified, the stricter requirement applies. NULL means no requirement is specified in days.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35`
+
+Type: **int32 __nullable__**  
+Category: **System**  
+Supported Filters: **Equals, GreaterThanOrLessThan**  
+Supports Order By: **False**  
+Show in UI: **ShownByDefault**  
+
+### MinShelfLifePercent
+
+The minimum remaining shelf life on the date of delivery to the customer, expressed as a percentage of the product’s total shelf life. Applies when no product-specific requirement is defined. If both days and percentage are specified, the stricter requirement applies. NULL means no percentage requirement is specified.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35`
+
+Type: **decimal (7, 6) __nullable__**  
+Category: **System**  
+Supported Filters: **Equals, GreaterThanOrLessThan**  
+Supports Order By: **False**  
 Show in UI: **ShownByDefault**  
 
 ### Number

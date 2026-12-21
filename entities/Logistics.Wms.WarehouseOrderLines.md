@@ -40,6 +40,7 @@ Aggregate Root:
 | [FulfillmentGroup](Logistics.Wms.WarehouseOrderLines.md#fulfillmentgroup) | int32 __nullable__ | Specifies the fulfillment group used to separate and group Warehouse Order lines during execution. Lines with the same value belong to the same fulfillment group, while different values identify separate groups. A null value also represents a separate fulfillment group.`Filter(multi eq;ge;le)` `Introduced in version 27.1.1.77` |
 | [LineGroupNo](Logistics.Wms.WarehouseOrderLines.md#linegroupno) | int32 | Line group number. Indicates which lines are part of the same group e.g. group of components of the same composite product.`Required` `Default(1)` `Filter(eq;ge;le)` `Introduced in version 23.1.0.67` |
 | [LineNo](Logistics.Wms.WarehouseOrderLines.md#lineno) | int32 | Unique consecutive line number within the order.`Required` `Filter(eq)` |
+| [MinExpiryDate](Logistics.Wms.WarehouseOrderLines.md#minexpirydate) | date __nullable__ | The earliest permissible expiry date of the lots that can be used to execute the warehouse order line. Only lots with an expiry date on or after the specified date are allowed. NULL means there is no minimum expiry date restriction.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35` |
 | [Notes](Logistics.Wms.WarehouseOrderLines.md#notes) | string (max) __nullable__ | Notes for this WarehouseOrderLine. |
 | [ParentLineNo](Logistics.Wms.WarehouseOrderLines.md#parentlineno) | int32 __nullable__ | The number of the line within the parent document, which the current line executes. null when the current line does not execute another line.`Filter(multi eq)` `Introduced in version 22.1.4.26` |
 | [Quantity](Logistics.Wms.WarehouseOrderLines.md#quantity) | [Quantity (12, 3)](../data-types.md#quantity) | The quantity of the product, which should be operated.`Unit: QuantityUnit` `Required` `Default(0)` `Filter(eq;ge;le)` |
@@ -134,6 +135,16 @@ Back-End Default Expression:
 
 Front-End Recalc Expressions:  
 `( obj.WarehouseOrder.Lines.Select( c => c.LineNo).DefaultIfEmpty( 0).Max( ) + 10)`
+### MinExpiryDate
+
+The earliest permissible expiry date of the lots that can be used to execute the warehouse order line. Only lots with an expiry date on or after the specified date are allowed. NULL means there is no minimum expiry date restriction.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35`
+
+Type: **date __nullable__**  
+Category: **System**  
+Supported Filters: **Equals, GreaterThanOrLessThan**  
+Supports Order By: **False**  
+Show in UI: **ShownByDefault**  
+
 ### Notes
 
 Notes for this WarehouseOrderLine.

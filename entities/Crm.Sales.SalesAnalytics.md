@@ -32,37 +32,37 @@ Aggregate Tree
 
 | Name | Type | Description |
 | ---- | ---- | --- |
-| [DocumentDate](Crm.Sales.SalesAnalytics.md#documentdate) | date __nullable__ | Date to group for`Filter(ge;le)` `ORD` |
-| [LineAmount](Crm.Sales.SalesAnalytics.md#lineamount) | decimal (38, 2) | Line Amount for date`Required` |
-| [LineDiscountAmount](Crm.Sales.SalesAnalytics.md#linediscountamount) | decimal (38, 2) | Discount over Line Amount for Date`Required` |
-| [QuantityBase](Crm.Sales.SalesAnalytics.md#quantitybase) | decimal (38, 3) | Base Quantity for Date`Required` |
-| [SalesAnalyticId](Crm.Sales.SalesAnalytics.md#salesanalyticid) | guid | Row Id. `Required` `Filter(multi eq)` |
-| [StandardQuantityBase](Crm.Sales.SalesAnalytics.md#standardquantitybase) | decimal (38, 3) | Standard Base Quantity for Date`Required` |
+| [DocumentDate](Crm.Sales.SalesAnalytics.md#documentdate) | date | Date to group for`Required` `Filter(ge;le)` `ORD` |
+| [LineAmount](Crm.Sales.SalesAnalytics.md#lineamount) | decimal (38, 2) __nullable__ | Line Amount for date |
+| [LineDiscountAmount](Crm.Sales.SalesAnalytics.md#linediscountamount) | decimal (38, 2) __nullable__ | Discount over Line Amount for Date |
+| [QuantityBase](Crm.Sales.SalesAnalytics.md#quantitybase) | decimal (38, 3) __nullable__ | Base Quantity for Date |
+| [SalesAnalyticId](Crm.Sales.SalesAnalytics.md#salesanalyticid) | guid __nullable__ | Row Id. `Filter(multi eq)` |
+| [StandardQuantityBase](Crm.Sales.SalesAnalytics.md#standardquantitybase) | decimal (38, 3) __nullable__ | Standard Base Quantity for Date |
 
 ## References
 
 | Name | Type | Description |
 | ---- | ---- | --- |
 | [Customer](Crm.Sales.SalesAnalytics.md#customer) | [Customers](Crm.Sales.Customers.md) | Unique customer Id. |
-| [Dealer](Crm.Sales.SalesAnalytics.md#dealer) | [Dealers](Crm.Sales.Dealers.md) | External Dealer for this sales |
-| [DistributionChannel](Crm.Sales.SalesAnalytics.md#distributionchannel) | [DistributionChannels](Crm.Marketing.DistributionChannels.md) | Distribution Channel for this sales |
+| [Dealer](Crm.Sales.SalesAnalytics.md#dealer) | [Dealers](Crm.Sales.Dealers.md) (nullable) | External Dealer for this sales |
+| [DistributionChannel](Crm.Sales.SalesAnalytics.md#distributionchannel) | [DistributionChannels](Crm.Marketing.DistributionChannels.md) (nullable) | Distribution Channel for this sales |
 | [DocumentCurrency](Crm.Sales.SalesAnalytics.md#documentcurrency) | [Currencies](General.Currencies.Currencies.md) | Currency for this sales |
-| [EndCustomerParty](Crm.Sales.SalesAnalytics.md#endcustomerparty) | [Parties](General.Contacts.Parties.md) | Unique party id. |
+| [EndCustomerParty](Crm.Sales.SalesAnalytics.md#endcustomerparty) | [Parties](General.Contacts.Parties.md) (nullable) | Unique party id. |
 | [EnterpriseCompany](Crm.Sales.SalesAnalytics.md#enterprisecompany) | [EnterpriseCompanies](General.EnterpriseCompanies.md) | The Enterprise Company to which this SalesAnalyticsEntry applies. |
-| [EnterpriseCompanyLocation](Crm.Sales.SalesAnalytics.md#enterprisecompanylocation) | [CompanyLocations](General.Contacts.CompanyLocations.md) | The Enterprise Company Location to which this SalesAnalyticsEntry applies. |
+| [EnterpriseCompanyLocation](Crm.Sales.SalesAnalytics.md#enterprisecompanylocation) | [CompanyLocations](General.Contacts.CompanyLocations.md) (nullable) | The Enterprise Company Location to which this SalesAnalyticsEntry applies. |
 | [Product](Crm.Sales.SalesAnalytics.md#product) | [Products](General.Products.Products.md) | Unique id of the item. |
-| [ProductVariant](Crm.Sales.SalesAnalytics.md#productvariant) | [ProductVariants](General.Products.ProductVariants.md) | Product Variant for this sales |
-| [SalesPerson](Crm.Sales.SalesAnalytics.md#salesperson) | [SalesPersons](Crm.SalesForce.SalesPersons.md) | Unique sales person for this sales |
-| [Store](Crm.Sales.SalesAnalytics.md#store) | [Stores](Logistics.Inventory.Stores.md) | Unique store Id. |
+| [ProductVariant](Crm.Sales.SalesAnalytics.md#productvariant) | [ProductVariants](General.Products.ProductVariants.md) (nullable) | Product Variant for this sales |
+| [SalesPerson](Crm.Sales.SalesAnalytics.md#salesperson) | [SalesPersons](Crm.SalesForce.SalesPersons.md) (nullable) | Unique sales person for this sales |
+| [Store](Crm.Sales.SalesAnalytics.md#store) | [Stores](Logistics.Inventory.Stores.md) (nullable) | Unique store Id. |
 
 
 ## Attribute Details
 
 ### DocumentDate
 
-Date to group for`Filter(ge;le)` `ORD`
+Date to group for`Required` `Filter(ge;le)` `ORD`
 
-Type: **date __nullable__**  
+Type: **date**  
 Category: **System**  
 Supported Filters: **GreaterThanOrLessThan**  
 Supports Order By: **True**  
@@ -70,9 +70,9 @@ Show in UI: **ShownByDefault**
 
 ### LineAmount
 
-Line Amount for date`Required`
+Line Amount for date
 
-Type: **decimal (38, 2)**  
+Type: **decimal (38, 2) __nullable__**  
 Category: **System**  
 Supported Filters: **NotFilterable**  
 Supports Order By: **False**  
@@ -80,9 +80,9 @@ Show in UI: **ShownByDefault**
 
 ### LineDiscountAmount
 
-Discount over Line Amount for Date`Required`
+Discount over Line Amount for Date
 
-Type: **decimal (38, 2)**  
+Type: **decimal (38, 2) __nullable__**  
 Category: **System**  
 Supported Filters: **NotFilterable**  
 Supports Order By: **False**  
@@ -90,9 +90,9 @@ Show in UI: **ShownByDefault**
 
 ### QuantityBase
 
-Base Quantity for Date`Required`
+Base Quantity for Date
 
-Type: **decimal (38, 3)**  
+Type: **decimal (38, 3) __nullable__**  
 Category: **System**  
 Supported Filters: **NotFilterable**  
 Supports Order By: **False**  
@@ -100,18 +100,18 @@ Show in UI: **ShownByDefault**
 
 ### SalesAnalyticId
 
-Row Id. `Required` `Filter(multi eq)`
+Row Id. `Filter(multi eq)`
 
-Type: **guid**  
+Type: **guid __nullable__**  
 Category: **System**  
 Supported Filters: **Equals, EqualsIn**  
 Show in UI: **ShownByDefault**  
 
 ### StandardQuantityBase
 
-Standard Base Quantity for Date`Required`
+Standard Base Quantity for Date
 
-Type: **decimal (38, 3)**  
+Type: **decimal (38, 3) __nullable__**  
 Category: **System**  
 Supported Filters: **NotFilterable**  
 Supports Order By: **False**  
@@ -135,7 +135,7 @@ Show in UI: **ShownByDefault**
 
 External Dealer for this sales
 
-Type: **[Dealers](Crm.Sales.Dealers.md)**  
+Type: **[Dealers](Crm.Sales.Dealers.md) (nullable)**  
 Category: **System**  
 Inherited From: **Crm_Dealers_Table.Dealer_Id**  
 Supported Filters: **Equals, EqualsIn**  
@@ -146,7 +146,7 @@ Show in UI: **ShownByDefault**
 
 Distribution Channel for this sales
 
-Type: **[DistributionChannels](Crm.Marketing.DistributionChannels.md)**  
+Type: **[DistributionChannels](Crm.Marketing.DistributionChannels.md) (nullable)**  
 Category: **System**  
 Inherited From: **Crm_Distribution_Channels_Table.Distribution_Channel_Id**  
 Supported Filters: **Equals, EqualsIn**  
@@ -168,7 +168,7 @@ Show in UI: **ShownByDefault**
 
 Unique party id.
 
-Type: **[Parties](General.Contacts.Parties.md)**  
+Type: **[Parties](General.Contacts.Parties.md) (nullable)**  
 Category: **System**  
 Inherited From: **Gen_Parties_Table.Id**  
 Supported Filters: **Equals, EqualsIn**  
@@ -190,7 +190,7 @@ Show in UI: **ShownByDefault**
 
 The Enterprise Company Location to which this SalesAnalyticsEntry applies.
 
-Type: **[CompanyLocations](General.Contacts.CompanyLocations.md)**  
+Type: **[CompanyLocations](General.Contacts.CompanyLocations.md) (nullable)**  
 Category: **System**  
 Inherited From: **Cm_Company_Locations_Table.Company_Location_Id**  
 Supported Filters: **Equals, EqualsIn**  
@@ -212,7 +212,7 @@ Show in UI: **ShownByDefault**
 
 Product Variant for this sales
 
-Type: **[ProductVariants](General.Products.ProductVariants.md)**  
+Type: **[ProductVariants](General.Products.ProductVariants.md) (nullable)**  
 Category: **System**  
 Inherited From: **Gen_Product_Variants_Table.Product_Variant_Id**  
 Supported Filters: **Equals, EqualsIn**  
@@ -223,7 +223,7 @@ Show in UI: **ShownByDefault**
 
 Unique sales person for this sales
 
-Type: **[SalesPersons](Crm.SalesForce.SalesPersons.md)**  
+Type: **[SalesPersons](Crm.SalesForce.SalesPersons.md) (nullable)**  
 Category: **System**  
 Inherited From: **Crm_Sales_Persons_Table.Sales_Person_Id**  
 Supported Filters: **Equals, EqualsIn**  
@@ -234,7 +234,7 @@ Show in UI: **ShownByDefault**
 
 Unique store Id.
 
-Type: **[Stores](Logistics.Inventory.Stores.md)**  
+Type: **[Stores](Logistics.Inventory.Stores.md) (nullable)**  
 Category: **System**  
 Inherited From: **Inv_Stores_Table.Id**  
 Supported Filters: **Equals, EqualsIn**  

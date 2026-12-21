@@ -4,6 +4,7 @@ uid: Projects.Agile
 # Projects.Agile Namespace
 
 ## Entities
+- [ActivityTypes](Projects.Agile.ActivityTypes.md)  
 - [CaseAssignmentRules](Projects.Agile.CaseAssignmentRules.md)  
 - [CaseCategories](Projects.Agile.CaseCategories.md)  
 - [CaseCategoryRelationships](Projects.Agile.CaseCategoryRelationships.md)  
