@@ -47,6 +47,7 @@ Aggregate Root:
 | ---- | ---- | --- |
 | [AmountType](Regulatory.Saft.ProfileTaxCodeByAccounts.md#amounttype) | [AmountType](Regulatory.Saft.ProfileTaxCodeByAccounts.md#amounttype) __nullable__ | Specifies whether the mapping applies to a base amount or a tax amount.`Default(&quot;T&quot;)` `Filter(eq)` `Introduced in version 27.1.1.84` |
 | [CustomPropertyValue](Regulatory.Saft.ProfileTaxCodeByAccounts.md#custompropertyvalue) | string (254) __nullable__ | The specific value of the selected analytic custom property for which this mapping applies.`Filter(like)` |
+| [DebitCreditIndicator](Regulatory.Saft.ProfileTaxCodeByAccounts.md#debitcreditindicator) | [DebitCreditIndicator](Regulatory.Saft.ProfileTaxCodeByAccounts.md#debitcreditindicator) __nullable__ | Debit or credit side of the account for this tax code mapping.`Filter(eq)` `Introduced in version 27.1.2.39` |
 | [Notes](Regulatory.Saft.ProfileTaxCodeByAccounts.md#notes) | string (max) __nullable__ | Additional explanation or comments about this mapping rule (e.g., rationale, special cases, internal reference).`Filter(like)` |
 
 ## References
@@ -103,6 +104,24 @@ Show in UI: **ShownByDefault**
 
 Front-End Recalc Expressions:  
 `IIF( ( obj.CustomProperty == null), null, obj.CustomPropertyValue)`
+### DebitCreditIndicator
+
+Debit or credit side of the account for this tax code mapping.`Filter(eq)` `Introduced in version 27.1.2.39`
+
+Type: **[DebitCreditIndicator](Regulatory.Saft.ProfileTaxCodeByAccounts.md#debitcreditindicator) __nullable__**  
+Category: **System**  
+Allowed values for the `DebitCreditIndicator`(Regulatory.Saft.ProfileTaxCodeByAccounts.md#debitcreditindicator) data attribute  
+Allowed Values (Regulatory.Saft.ProfileTaxCodeByAccountsRepository.DebitCreditIndicator Enum Members)  
+
+| Value | Description |
+| ---- | --- |
+| Debit | Debit. Stored as 'D'. <br /> Database Value: 'D' <br /> Model Value: 0 <br /> Domain API Value: 'Debit' |
+| Credit | Credit. Stored as 'C'. <br /> Database Value: 'C' <br /> Model Value: 1 <br /> Domain API Value: 'Credit' |
+
+Supported Filters: **Equals**  
+Supports Order By: **False**  
+Show in UI: **ShownByDefault**  
+
 ### Notes
 
 Additional explanation or comments about this mapping rule (e.g., rationale, special cases, internal reference).`Filter(like)`
