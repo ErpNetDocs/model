@@ -59,6 +59,7 @@ Aggregate Tree
 | [IsActive](Systems.Documents.DocumentAmountTypes.md#isactive) | boolean | 1 when the amount type is active for new records; 0 - otherwise`Required` `Default(true)` `Filter(eq)` |
 | [PercentInputAllowed](Systems.Documents.DocumentAmountTypes.md#percentinputallowed) | boolean | 1 when the user is allowed to input percent of total for distribution`Required` `Default(true)` `Filter(eq)` |
 | [RoundScale](Systems.Documents.DocumentAmountTypes.md#roundscale) | int32 __nullable__ | The amounts should be rounded with the specified number of digits after the decimal point. NULL means to use the currency default |
+| [SystemType](Systems.Documents.DocumentAmountTypes.md#systemtype) | [SystemType](Systems.Documents.DocumentAmountTypes.md#systemtype) __nullable__ | System type of the document amount type (e.g. VAT).`Filter(eq)` `Introduced in version 27.1.2.40` |
 | [UnitAmountInputAllowed](Systems.Documents.DocumentAmountTypes.md#unitamountinputallowed) | boolean | Specifies whether the user is allowed to input fixed unit amount for the calculation of the amount.`Required` `Default(false)` `Filter(eq)` |
 
 ## References
@@ -257,6 +258,23 @@ The amounts should be rounded with the specified number of digits after the deci
 Type: **int32 __nullable__**  
 Category: **System**  
 Supported Filters: **NotFilterable**  
+Supports Order By: **False**  
+Show in UI: **ShownByDefault**  
+
+### SystemType
+
+System type of the document amount type (e.g. VAT).`Filter(eq)` `Introduced in version 27.1.2.40`
+
+Type: **[SystemType](Systems.Documents.DocumentAmountTypes.md#systemtype) __nullable__**  
+Category: **System**  
+Allowed values for the `SystemType`(Systems.Documents.DocumentAmountTypes.md#systemtype) data attribute  
+Allowed Values (Systems.Documents.DocumentAmountTypesRepository.SystemType Enum Members)  
+
+| Value | Description |
+| ---- | --- |
+| VAT | VAT. Stored as 'VAT'. <br /> Database Value: 'VAT' <br /> Model Value: 0 <br /> Domain API Value: 'VAT' |
+
+Supported Filters: **Equals**  
 Supports Order By: **False**  
 Show in UI: **ShownByDefault**  
 

@@ -28,6 +28,7 @@ Represents the different types of additional amounts which are calculated for th
 |[Percent_Input_Allowed](#percent_input_allowed)|`bit` |1 when the user is allowed to input percent of total for distribution|
 |[Round_Scale](#round_scale)|`int` |The amounts should be rounded with the specified number of digits after the decimal point. NULL means to use the currency default|
 |[Row_Version](#row_version)|`timestamp` ||
+|[System_Type](#system_type)|`char(3)` Allowed: `VAT`|System type of the document amount type (e.g. VAT).|
 |[Unit_Amount_Input_Allowed](#unit_amount_input_allowed)|`bit` |Specifies whether the user is allowed to input fixed unit amount for the calculation of the amount.|
 
 ## Columns
@@ -591,6 +592,43 @@ The amounts should be rounded with the specified number of digits after the deci
 |UI Width|Medium|
 |User Login|no|
 |Visible|no|
+
+### System_Type
+
+
+System type of the document amount type (e.g. VAT).
+
+| Property | Value |
+| - | - |
+|Allowed Values|`VAT`|
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|None|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|3|
+|Order|2147483647|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|no|
+|RTF|no|
+|Sortable|no|
+|Summary Type|None|
+|Supports EQUALS_IN|no|
+|Type|char(3) (Allows NULL)|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### System_Type - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|yes|no|
 
 ### Unit_Amount_Input_Allowed
 
