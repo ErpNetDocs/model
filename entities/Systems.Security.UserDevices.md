@@ -43,7 +43,7 @@ Aggregate Root:
 | [LastLoginTimeUtc](Systems.Security.UserDevices.md#lastlogintimeutc) | datetime | The exact server time (in UTC) when the device was last used to sign in.`Required` `Default(NowUtc)` `Filter(ge;le)` `ORD` `ReadOnly` `Introduced in version 25.1.2.30` |
 | [NotificationsAllowed](Systems.Security.UserDevices.md#notificationsallowed) | boolean | Тhe device is allowed to receive notifications from the system.`Required` `Default(true)` `Filter(eq)` `Introduced in version 25.1.2.30` |
 | [NotificationsSystem](Systems.Security.UserDevices.md#notificationssystem) | [NotificationsSystem](Systems.Security.UserDevices.md#notificationssystem) | The type or system of notifications allowed on the device, typically referring to the notification service (e.g., FCM, WebPush, etc.).`Required` `Filter(multi eq)` `ReadOnly` `Introduced in version 25.1.2.30` |
-| [NotificationsToken](Systems.Security.UserDevices.md#notificationstoken) | string (2048) __nullable__ | A token used for sending notifications to the device, such as a push notification token. NULL if not applicable.`ReadOnly` `Introduced in version 25.1.2.30` |
+| [NotificationsToken](Systems.Security.UserDevices.md#notificationstoken) | string (2048) __nullable__ | A token used for sending notifications to the device, such as a push notification token. NULL if not applicable.`Filter(multi eq)` `ReadOnly` `Introduced in version 25.1.2.30` |
 
 ## References
 
@@ -150,11 +150,11 @@ Show in UI: **ShownByDefault**
 
 ### NotificationsToken
 
-A token used for sending notifications to the device, such as a push notification token. NULL if not applicable.`ReadOnly` `Introduced in version 25.1.2.30`
+A token used for sending notifications to the device, such as a push notification token. NULL if not applicable.`Filter(multi eq)` `ReadOnly` `Introduced in version 25.1.2.30`
 
 Type: **string (2048) __nullable__**  
 Category: **System**  
-Supported Filters: **NotFilterable**  
+Supported Filters: **Equals, EqualsIn**  
 Supports Order By: **False**  
 Maximum Length: **2048**  
 Show in UI: **ShownByDefault**  
