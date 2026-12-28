@@ -16,7 +16,7 @@ External login providers. Entity: Sec_User_Provider_Logins (Introduced in versio
 | Name | Type | Description |
 | - | - | --- |
 |[Provider_Key](#provider_key)|`nvarchar(450)` |The key, which the provider provided for logging the user.|
-|[Provider_Name](#provider_name)|`nvarchar(50)` Allowed: `ERPNET`, `GOOGLE`, `FACEBOOK`|The system name of the authentication provider. It should be already registered for the domain.|
+|[Provider_Name](#provider_name)|`nvarchar(50)` Allowed: `ERPNET`, `GOOGLE`, `FACEBOOK`, `AZUREAD`|The system name of the authentication provider. It should be already registered for the domain.|
 |[Row_Version](#row_version)|`timestamp` ||
 |[User_Id](#user_id)|`uniqueidentifier` |The user for which the login is defined.|
 |[User_Provider_Login_Id](#user_provider_login_id)|`uniqueidentifier` `PK`||
@@ -66,7 +66,7 @@ The system name of the authentication provider. It should be already registered 
 
 | Property | Value |
 | - | - |
-|Allowed Values|`ERPNET`, `GOOGLE`, `FACEBOOK`|
+|Allowed Values|`ERPNET`, `GOOGLE`, `FACEBOOK`, `AZUREAD`|
 |Auto Complete|no|
 |Data Filter|no|
 |Default Value|None|
@@ -81,7 +81,7 @@ The system name of the authentication provider. It should be already registered 
 |Primary Key|no|
 |Readonly|no|
 |RTF|no|
-|Sortable|no|
+|Sortable|yes|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
 |Type|nvarchar(50)|

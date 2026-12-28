@@ -37,7 +37,7 @@ Aggregate Root:
 | Name | Type | Description |
 | ---- | ---- | --- |
 | [ProviderKey](Systems.Security.UserProviderLogins.md#providerkey) | string (450) | The key, which the provider provided for logging the user.`Required` `Filter(multi eq)` |
-| [ProviderName](Systems.Security.UserProviderLogins.md#providername) | [ProviderName](Systems.Security.UserProviderLogins.md#providername) | The system name of the authentication provider. It should be already registered for the domain.`Required` `Filter(eq)` `Introduced in version 20.1` |
+| [ProviderName](Systems.Security.UserProviderLogins.md#providername) | [ProviderName](Systems.Security.UserProviderLogins.md#providername) | The system name of the authentication provider. It should be already registered for the domain.`Required` `Filter(eq)` `ORD` `Introduced in version 20.1` |
 
 ## References
 
@@ -70,9 +70,10 @@ Show in UI: **ShownByDefault**
 
 ### ProviderName
 
-The system name of the authentication provider. It should be already registered for the domain.`Required` `Filter(eq)` `Introduced in version 20.1`
+The system name of the authentication provider. It should be already registered for the domain.`Required` `Filter(eq)` `ORD` `Introduced in version 20.1`
 
 Type: **[ProviderName](Systems.Security.UserProviderLogins.md#providername)**  
+Indexed: **True**  
 Category: **System**  
 Allowed values for the `ProviderName`(Systems.Security.DomainProviders.md#providername) data attribute  
 Allowed Values (Systems.Security.DomainProvidersRepository.ProviderName Enum Members)  
@@ -80,12 +81,12 @@ Allowed Values (Systems.Security.DomainProvidersRepository.ProviderName Enum Mem
 | Value | Description |
 | ---- | --- |
 | ERPNET | ERPNET value. Stored as 'ERPNET'. <br /> Database Value: 'ERPNET' <br /> Model Value: 0 <br /> Domain API Value: 'ERPNET' |
-| AZUREAD | AZUREAD value. Stored as 'AZUREAD'. <br /> Model Value: 1 <br /> Domain API Value: 'AZUREAD' |
+| AZUREAD | AZUREAD value. Stored as 'AZUREAD'. <br /> Database Value: 'AZUREAD' <br /> Model Value: 1 <br /> Domain API Value: 'AZUREAD' |
 | GOOGLE | GOOGLE value. Stored as 'GOOGLE'. <br /> Database Value: 'GOOGLE' <br /> Model Value: 2 <br /> Domain API Value: 'GOOGLE' |
 | FACEBOOK | FACEBOOK value. Stored as 'FACEBOOK'. <br /> Database Value: 'FACEBOOK' <br /> Model Value: 3 <br /> Domain API Value: 'FACEBOOK' |
 
 Supported Filters: **Equals**  
-Supports Order By: **False**  
+Supports Order By: **True**  
 Show in UI: **ShownByDefault**  
 
 ### Id
