@@ -50,6 +50,7 @@ Aggregate Root:
 | Name | Type | Description |
 | ---- | ---- | --- |
 | [Domain](Systems.Security.DomainProviders.md#domain) | [Domains](Systems.Security.Domains.md) | The domain for which the provider is setup. |
+| [TemplateUser](Systems.Security.DomainProviders.md#templateuser) | [Users](Systems.Security.Users.md) (nullable) | User used as a template when new users are created automatically. |
 
 
 ## System Attributes
@@ -208,6 +209,15 @@ Type: **[Domains](Systems.Security.Domains.md)**
 Category: **System**  
 Supported Filters: **Equals, EqualsIn**  
 [Filterable Reference](https://docs.erp.net/dev/domain-api/filterable-references.html): **True**  
+Show in UI: **ShownByDefault**  
+
+### TemplateUser
+
+User used as a template when new users are created automatically.
+
+Type: **[Users](Systems.Security.Users.md) (nullable)**  
+Category: **System**  
+Supported Filters: **Equals, EqualsIn**  
 Show in UI: **ShownByDefault**  
 
 

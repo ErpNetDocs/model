@@ -35,12 +35,12 @@ Aggregate Tree
 
 | Name | Type | Description |
 | ---- | ---- | --- |
-| [Code](General.Products.Brands.md#code) | string (16) __nullable__ | Unique code identifying the brand.`ORD` |
+| [Code](General.Products.Brands.md#code) | string (16) __nullable__ | Unique code identifying the brand.`Filter(eq)` `ORD` |
 | [IsActive](General.Products.Brands.md#isactive) | boolean | Indicates whether the brand is active.`Required` `Default(true)` `Filter(eq)` |
 | [Logo](General.Products.Brands.md#logo) | byte[] __nullable__ | Logo of the brand. |
-| [Manufacturer](General.Products.Brands.md#manufacturer) | string (254) __nullable__ | The main manufacturer of the products under this brand. |
-| [Name](General.Products.Brands.md#name) | [MultilanguageString (254)](../data-types.md#multilanguagestring) | Name of the brand.`Required` |
-| [Notes](General.Products.Brands.md#notes) | string (254) __nullable__ | Additional information about the brand. |
+| [Manufacturer](General.Products.Brands.md#manufacturer) | string (254) __nullable__ | The main manufacturer of the products under this brand.`Filter(eq;like)` |
+| [Name](General.Products.Brands.md#name) | [MultilanguageString (254)](../data-types.md#multilanguagestring) | Name of the brand.`Required` `Filter(eq)` |
+| [Notes](General.Products.Brands.md#notes) | string (254) __nullable__ | Additional information about the brand.`Filter(like)` |
 
 
 ## System Attributes
@@ -60,12 +60,12 @@ Aggregate Tree
 
 ### Code
 
-Unique code identifying the brand.`ORD`
+Unique code identifying the brand.`Filter(eq)` `ORD`
 
 Type: **string (16) __nullable__**  
 Indexed: **True**  
 Category: **System**  
-Supported Filters: **NotFilterable**  
+Supported Filters: **Equals**  
 Supports Order By: **True**  
 Maximum Length: **16**  
 Show in UI: **ShownByDefault**  
@@ -93,32 +93,32 @@ Show in UI: **ShownByDefault**
 
 ### Manufacturer
 
-The main manufacturer of the products under this brand.
+The main manufacturer of the products under this brand.`Filter(eq;like)`
 
 Type: **string (254) __nullable__**  
 Category: **System**  
-Supported Filters: **NotFilterable**  
+Supported Filters: **Equals, Like**  
 Supports Order By: **False**  
 Maximum Length: **254**  
 Show in UI: **ShownByDefault**  
 
 ### Name
 
-Name of the brand.`Required`
+Name of the brand.`Required` `Filter(eq)`
 
 Type: **[MultilanguageString (254)](../data-types.md#multilanguagestring)**  
 Category: **System**  
-Supported Filters: **NotFilterable**  
+Supported Filters: **Equals**  
 Supports Order By: **False**  
 Show in UI: **ShownByDefault**  
 
 ### Notes
 
-Additional information about the brand.
+Additional information about the brand.`Filter(like)`
 
 Type: **string (254) __nullable__**  
 Category: **System**  
-Supported Filters: **NotFilterable**  
+Supported Filters: **Like**  
 Supports Order By: **False**  
 Maximum Length: **254**  
 Show in UI: **ShownByDefault**  

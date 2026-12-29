@@ -89,6 +89,12 @@ Unique code identifying the brand.
 |User Login|no|
 |Visible|yes|
 
+#### Code - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|yes|no|
+
 ### IsActive
 
 
@@ -185,6 +191,13 @@ The main manufacturer of the products under this brand.
 |User Login|no|
 |Visible|yes|
 
+#### Manufacturer - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|yes|no|
+|Like|None|no|no|
+
 ### Name
 
 
@@ -214,6 +227,12 @@ Name of the brand.
 |UI Width|100|
 |User Login|no|
 |Visible|yes|
+
+#### Name - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|no|no|
 
 ### Notes
 
@@ -245,6 +264,12 @@ Additional information about the brand.
 |User Login|no|
 |Visible|yes|
 
+#### Notes - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Like|None|no|no|
+
 ### Row_Version
 
 
@@ -259,7 +284,7 @@ Contains information about product brands - name, manufacturer, logo etc.
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|-1|
-|Order|2147483647|
+|Order|7|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|

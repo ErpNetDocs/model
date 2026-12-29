@@ -25,6 +25,7 @@ The external authentication providers, linked to the domain. Contains data about
 |[Notes](#notes)|`nvarchar(max)` ||
 |[Provider_Name](#provider_name)|`nvarchar(256)` Allowed: `ERPNET`, `AZUREAD`, `GOOGLE`, `FACEBOOK`|The system name of the user authentication provider. For example GOOGLE, FACEBOOK, MICROSOFT, AZUREAD, ERPNET, etc.|
 |[Row_Version](#row_version)|`timestamp` ||
+|[Template_User_Id](#template_user_id)|`uniqueidentifier` |User used as a template when new users are created automatically.|
 |[Tenant_ID](#tenant_id)|`nvarchar(254)` |When the authentication provider is multi-tenant, this specifies the tenant ID. For example, Google, Facebook and Microsoft are singe-tenant, while AzureAD is multi-tenant.|
 
 ## Columns
@@ -44,7 +45,7 @@ Controls automatic account creation when this provider authenticates a user and 
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|3|
-|Order|2147483647|
+|Order|10|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -80,7 +81,7 @@ This is the Client_ID of our registration within the provider.
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|254|
-|Order|2147483647|
+|Order|6|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -110,7 +111,7 @@ This is the password, which we, as a client app, use to access the authenticatio
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|254|
-|Order|2147483647|
+|Order|7|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -140,7 +141,7 @@ Specifies the (multi-language) display name of the button in the login form. Esp
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|254|
-|Order|2147483647|
+|Order|9|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -170,7 +171,7 @@ The domain for which the provider is setup.
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|-1|
-|Order|2147483647|
+|Order|1|
 |Ownership Reference|yes|
 |Pasword|no|
 |Picture|no|
@@ -204,7 +205,7 @@ The domain for which the provider is setup.
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|-1|
-|Order|2147483647|
+|Order|0|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -241,7 +242,7 @@ Specifies whether the provider is currently active for the domain.
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|-1|
-|Order|2147483647|
+|Order|5|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -274,7 +275,7 @@ Specifies whether the provider is currently active for the domain.
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|2147483647|
-|Order|2147483647|
+|Order|3|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -305,7 +306,7 @@ The system name of the user authentication provider. For example GOOGLE, FACEBOO
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|256|
-|Order|2147483647|
+|Order|2|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -338,7 +339,7 @@ The system name of the user authentication provider. For example GOOGLE, FACEBOO
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|-1|
-|Order|2147483647|
+|Order|4|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|
@@ -354,6 +355,43 @@ The system name of the user authentication provider. For example GOOGLE, FACEBOO
 |User Login|no|
 |Visible|no|
 
+### Template_User_Id
+
+
+User used as a template when new users are created automatically.
+
+| Property | Value |
+| - | - |
+|Auto Complete|no|
+|Data Filter|no|
+|Default Value|None|
+|Enter Stop|yes|
+|Ignore for Insert Order|no|
+|Is Entity Name|no|
+|Max Length|-1|
+|Order|11|
+|Ownership Reference|no|
+|Pasword|no|
+|Picture|no|
+|Primary Key|no|
+|Readonly|no|
+|Referenced Table|[Sec_Users](Sec_Users.md)|
+|RTF|no|
+|Sortable|no|
+|Summary Type|None|
+|Supports EQUALS_IN|yes|
+|Type|uniqueidentifier (Allows NULL)|
+|UI Memo Editor|no|
+|UI Width|Medium|
+|User Login|no|
+|Visible|yes|
+
+#### Template_User_Id - Supported Filters
+
+| Filter Type | Default | Include Nulls | Hidden by Default |
+| - | - | - | - |
+|Equals|`NULL`|yes|no|
+
 ### Tenant_ID
 
 
@@ -368,7 +406,7 @@ When the authentication provider is multi-tenant, this specifies the tenant ID. 
 |Ignore for Insert Order|no|
 |Is Entity Name|no|
 |Max Length|254|
-|Order|2147483647|
+|Order|8|
 |Ownership Reference|no|
 |Pasword|no|
 |Picture|no|

@@ -134,6 +134,7 @@ Allowed Values (Systems.Config.JobsRepository.JobType Enum Members)
 | DeleteExpiredAccessTokens | DeleteExpiredAccessTokens value. Stored as 'DRT'. <br /> Database Value: 'DRT' <br /> Model Value: 11 <br /> Domain API Value: 'DeleteExpiredAccessTokens' |
 | CreateExtensible<br />DataObjects | Create missing extensible data objects (EDO) for non-document entities.. Stored as 'CEO'. <br /> Database Value: 'CEO' <br /> Model Value: 12 <br /> Domain API Value: 'CreateExtensible<br />DataObjects' |
 | DeleteOldSaftExports | Deletes SAF-T exports older than 24 months and failed exports for earlier declarations.. Stored as 'DSE'. <br /> Database Value: 'DSE' <br /> Model Value: 13 <br /> Domain API Value: 'DeleteOldSaftExports' |
+| DeleteExpiredObjectFiles | Deletes files whose expiration time has been reached. Files without an expiration time are preserved.. Stored as 'DEF'. <br /> Database Value: 'DEF' <br /> Model Value: 14 <br /> Domain API Value: 'DeleteExpiredObjectFiles' |
 
 Supported Filters: **Equals, EqualsIn**  
 Supports Order By: **False**  

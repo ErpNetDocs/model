@@ -37,7 +37,8 @@ Aggregate Tree
 | [CreationTimeUtc](Systems.Core.ObjectFiles.md#creationtimeutc) | datetime | Time (in UTC), when the file was created.`Required` `Default(NowUtc)` `Filter(ge;le)` `Introduced in version 20.1` |
 | [EmbeddedFileContents](Systems.Core.ObjectFiles.md#embeddedfilecontents) | byte[] __nullable__ | Contains the contents of the file, when it is embedded in the database. NULL for linked files |
 | [EmbeddedThumbnailContents](Systems.Core.ObjectFiles.md#embeddedthumbnailcontents) | byte[] __nullable__ | Contains the compressed and/or resized contents of the file if applicable.`ReadOnly` `Introduced in version 24.1.1.85` |
-| [FileName](Systems.Core.ObjectFiles.md#filename) | string (254) | The file name of the linked or embedded file`Required` `Filter(eq;like)` |
+| [ExpirationTimeUtc](Systems.Core.ObjectFiles.md#expirationtimeutc) | datetime __nullable__ | The date and time (UTC) when the file becomes eligible for automatic deletion. NULL means the file does not expire.`Filter(ge;le)` `ORD` `Introduced in version 27.1.2.47` |
+| [FileName](Systems.Core.ObjectFiles.md#filename) | string (254) | The file name of the linked or embedded file`Required` `Filter(eq;like)` `ORD` |
 | [FileSizeBytes](Systems.Core.ObjectFiles.md#filesizebytes) | int32 __nullable__ | The file size in bytes. If empty the file size is unknown.`Introduced in version 22.1.5.46` |
 | [LastUpdateTimeUtc](Systems.Core.ObjectFiles.md#lastupdatetimeutc) | datetime | Time (in UTC), when the file was last updated.`Required` `Default(NowUtc)` `Filter(ge;le)` `Introduced in version 20.1` |
 | [LinkedFilePath](Systems.Core.ObjectFiles.md#linkedfilepath) | string (1024) __nullable__ | When the file is linked, contains the full path (including the file name) to the linked file. NULL for embedded files`Filter(eq;like)` |
@@ -45,7 +46,7 @@ Aggregate Tree
 | [MediaType](Systems.Core.ObjectFiles.md#mediatype) | string (128) __nullable__ | For media files, contains the Media Type as per the IANA registry (formerly known as the MIME Type). NULL for non-media files.`Introduced in version 20.1` |
 | [MediaWidth](Systems.Core.ObjectFiles.md#mediawidth) | int32 __nullable__ | Used (non-null) only for media files. Specifies the width for displaying the media.`Introduced in version 20.1` |
 | [Notes](Systems.Core.ObjectFiles.md#notes) | string (max) __nullable__ | User notes for the file attachment |
-| [PurposeCode](Systems.Core.ObjectFiles.md#purposecode) | string (32) __nullable__ | Code, designating the usage purpose of the file. The meaning of each code is up to the application with the exception of 'default/image', which is standartised as the default image for many types of objects.`Filter(eq)` |
+| [PurposeCode](Systems.Core.ObjectFiles.md#purposecode) | string (32) __nullable__ | Code, designating the usage purpose of the file. The meaning of each code is up to the application with the exception of 'default/image', which is standartised as the default image for many types of objects.`Filter(multi eq)` |
 | [Section](Systems.Core.ObjectFiles.md#section) | string (64) __nullable__ | A section name used to group files`Introduced in version 21.1.1.84` |
 
 ## References
@@ -143,14 +144,25 @@ Supported Filters: **NotFilterable**
 Supports Order By: **False**  
 Show in UI: **HiddenByDefault**  
 
+### ExpirationTimeUtc
+
+The date and time (UTC) when the file becomes eligible for automatic deletion. NULL means the file does not expire.`Filter(ge;le)` `ORD` `Introduced in version 27.1.2.47`
+
+Type: **datetime __nullable__**  
+Indexed: **True**  
+Category: **System**  
+Supported Filters: **GreaterThanOrLessThan**  
+Supports Order By: **True**  
+Show in UI: **ShownByDefault**  
+
 ### FileName
 
-The file name of the linked or embedded file`Required` `Filter(eq;like)`
+The file name of the linked or embedded file`Required` `Filter(eq;like)` `ORD`
 
 Type: **string (254)**  
 Category: **System**  
 Supported Filters: **Equals, Like**  
-Supports Order By: **False**  
+Supports Order By: **True**  
 Maximum Length: **254**  
 Show in UI: **ShownByDefault**  
 
@@ -230,11 +242,11 @@ Show in UI: **ShownByDefault**
 
 ### PurposeCode
 
-Code, designating the usage purpose of the file. The meaning of each code is up to the application with the exception of 'default/image', which is standartised as the default image for many types of objects.`Filter(eq)`
+Code, designating the usage purpose of the file. The meaning of each code is up to the application with the exception of 'default/image', which is standartised as the default image for many types of objects.`Filter(multi eq)`
 
 Type: **string (32) __nullable__**  
 Category: **System**  
-Supported Filters: **Equals**  
+Supported Filters: **Equals, EqualsIn**  
 Supports Order By: **False**  
 Maximum Length: **32**  
 Show in UI: **ShownByDefault**  
