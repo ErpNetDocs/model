@@ -44,10 +44,10 @@ Aggregate Tree
 | [ClosingStoreCost](Logistics.Inventory.StockMovementDetails.md#closingstorecost) | decimal (38, 2) | The contribution of the record to the inventory cost at the end of the reporting period, expressed in the currency of the store. Calculated as the opening store cost plus the receipt store cost minus the issue store cost.`Required` |
 | [DocumentDate](Logistics.Inventory.StockMovementDetails.md#documentdate) | date | The document date of the store transaction. NULL for opening balance records.`Required` `Filter(ge;le)` |
 | [FromDate](Logistics.Inventory.StockMovementDetails.md#fromdate) | date | The first date of the reporting period, inclusive. Must be the first day of a calendar month. The opening balance includes all inventory movements preceding this date.`Required` `Filter(eq)` |
-| [IssueBaseCost](Logistics.Inventory.StockMovementDetails.md#issuebasecost) | decimal (38, 3) | The total original cost of issues during the reporting period, expressed in the base currency of the enterprise company.`Required` `Filter(ge;le)` |
-| [IssueProductCost](Logistics.Inventory.StockMovementDetails.md#issueproductcost) | decimal (38, 3) | The total original cost of issues during the reporting period, expressed in the costing currency of the product.`Required` `Filter(ge;le)` |
-| [IssueQuantityBase](Logistics.Inventory.StockMovementDetails.md#issuequantitybase) | decimal (38, 3) | The total quantity issued during the reporting period, expressed in the base measurement unit of the product. Ordinary issues are represented as positive values.`Required` `Filter(ge;le)` |
-| [IssueStoreCost](Logistics.Inventory.StockMovementDetails.md#issuestorecost) | decimal (38, 3) | The total original cost of issues during the reporting period, expressed in the currency of the store.`Required` `Filter(ge;le)` |
+| [IssueBaseCost](Logistics.Inventory.StockMovementDetails.md#issuebasecost) | decimal (18, 2) | The total original cost of issues during the reporting period, expressed in the base currency of the enterprise company.`Required` `Filter(ge;le)` |
+| [IssueProductCost](Logistics.Inventory.StockMovementDetails.md#issueproductcost) | decimal (18, 2) | The total original cost of issues during the reporting period, expressed in the costing currency of the product.`Required` `Filter(ge;le)` |
+| [IssueQuantityBase](Logistics.Inventory.StockMovementDetails.md#issuequantitybase) | decimal (18, 3) | The total quantity issued during the reporting period, expressed in the base measurement unit of the product. Ordinary issues are represented as positive values.`Required` `Filter(ge;le)` |
+| [IssueStoreCost](Logistics.Inventory.StockMovementDetails.md#issuestorecost) | decimal (18, 2) | The total original cost of issues during the reporting period, expressed in the currency of the store.`Required` `Filter(ge;le)` |
 | [MovementType](Logistics.Inventory.StockMovementDetails.md#movementtype) | [MovementType](Logistics.Inventory.StockMovementDetails.md#movementtype) | The direction of the inventory movement. NULL for opening balance records.`Required` `Default(&quot;R&quot;)` `Filter(multi eq)` `Inherited from Inv_Transactions_Table.Movement_Type` |
 | [OpeningBalanceBaseCost](Logistics.Inventory.StockMovementDetails.md#openingbalancebasecost) | decimal (38, 2) | The original inventory cost at the beginning of the month, expressed in the base currency of the enterprise company.`Required` `Filter(ge;le)` |
 | [OpeningBalanceQuantityBase](Logistics.Inventory.StockMovementDetails.md#openingbalancequantitybase) | decimal (38, 3) | The inventory balance at the beginning of the month, before any movements within the month, expressed in the base measurement unit of the product. This measure is semi-additive: it can be aggregated across compatible inventory dimensions but not across months.`Required` `Filter(ge;le)` |
@@ -63,10 +63,10 @@ Aggregate Tree
 | [OpeningReceiptQuantityBase](Logistics.Inventory.StockMovementDetails.md#openingreceiptquantitybase) | decimal (38, 3) | The opening total quantity received, expressed in the base measurement unit of the product.`Required` |
 | [OpeningReceiptStoreCost](Logistics.Inventory.StockMovementDetails.md#openingreceiptstorecost) | decimal (38, 2) | The opening total original cost of receipts, expressed in the currency of the store.`Required` |
 | [OpeningStoreCost](Logistics.Inventory.StockMovementDetails.md#openingstorecost) | decimal (38, 2) | The contribution of the record to the inventory cost at the beginning of the reporting period, expressed in the currency of the store.`Required` |
-| [ReceiptBaseCost](Logistics.Inventory.StockMovementDetails.md#receiptbasecost) | decimal (38, 3) | The total original cost of receipts during the reporting period, expressed in the base currency of the enterprise company.`Required` `Filter(ge;le)` |
-| [ReceiptProductCost](Logistics.Inventory.StockMovementDetails.md#receiptproductcost) | decimal (38, 3) | The total original cost of receipts during the reporting period, expressed in the costing currency of the product.`Required` `Filter(ge;le)` |
-| [ReceiptQuantityBase](Logistics.Inventory.StockMovementDetails.md#receiptquantitybase) | decimal (38, 3) | The total quantity received during the reporting period, expressed in the base measurement unit of the product.`Required` `Filter(ge;le)` |
-| [ReceiptStoreCost](Logistics.Inventory.StockMovementDetails.md#receiptstorecost) | decimal (38, 3) | The total original cost of receipts during the reporting period, expressed in the currency of the store.`Required` `Filter(ge;le)` |
+| [ReceiptBaseCost](Logistics.Inventory.StockMovementDetails.md#receiptbasecost) | decimal (18, 2) | The total original cost of receipts during the reporting period, expressed in the base currency of the enterprise company.`Required` `Filter(ge;le)` |
+| [ReceiptProductCost](Logistics.Inventory.StockMovementDetails.md#receiptproductcost) | decimal (18, 2) | The total original cost of receipts during the reporting period, expressed in the costing currency of the product.`Required` `Filter(ge;le)` |
+| [ReceiptQuantityBase](Logistics.Inventory.StockMovementDetails.md#receiptquantitybase) | decimal (18, 3) | The total quantity received during the reporting period, expressed in the base measurement unit of the product.`Required` `Filter(ge;le)` |
+| [ReceiptStoreCost](Logistics.Inventory.StockMovementDetails.md#receiptstorecost) | decimal (18, 2) | The total original cost of receipts during the reporting period, expressed in the currency of the store.`Required` `Filter(ge;le)` |
 | [RowType](Logistics.Inventory.StockMovementDetails.md#rowtype) | [RowType](Logistics.Inventory.StockMovementDetails.md#rowtype) | Specifies whether the record represents an opening inventory balance or an individual inventory movement.`Required` |
 | [RunningBalanceBaseCost](Logistics.Inventory.StockMovementDetails.md#runningbalancebasecost) | decimal (18, 2) __nullable__ | The cumulative net original cost of inventory movements within the reporting period through the current movement, expressed in the base currency of the enterprise company. NULL for opening balance records. This is a non-additive measure.`Introduced in version 27.1.2.37` |
 | [RunningBalanceProductCost](Logistics.Inventory.StockMovementDetails.md#runningbalanceproductcost) | decimal (18, 2) __nullable__ | The cumulative net original cost of inventory movements within the reporting period through the current movement, expressed in the costing currency of the product. NULL for opening balance records. This is a non-additive measure.`Introduced in version 27.1.2.37` |
@@ -254,7 +254,7 @@ Show in UI: **ShownByDefault**
 
 The total original cost of issues during the reporting period, expressed in the base currency of the enterprise company.`Required` `Filter(ge;le)`
 
-Type: **decimal (38, 3)**  
+Type: **decimal (18, 2)**  
 Category: **System**  
 Supported Filters: **GreaterThanOrLessThan**  
 Supports Order By: **False**  
@@ -264,7 +264,7 @@ Show in UI: **ShownByDefault**
 
 The total original cost of issues during the reporting period, expressed in the costing currency of the product.`Required` `Filter(ge;le)`
 
-Type: **decimal (38, 3)**  
+Type: **decimal (18, 2)**  
 Category: **System**  
 Supported Filters: **GreaterThanOrLessThan**  
 Supports Order By: **False**  
@@ -274,7 +274,7 @@ Show in UI: **ShownByDefault**
 
 The total quantity issued during the reporting period, expressed in the base measurement unit of the product. Ordinary issues are represented as positive values.`Required` `Filter(ge;le)`
 
-Type: **decimal (38, 3)**  
+Type: **decimal (18, 3)**  
 Category: **System**  
 Supported Filters: **GreaterThanOrLessThan**  
 Supports Order By: **False**  
@@ -284,7 +284,7 @@ Show in UI: **ShownByDefault**
 
 The total original cost of issues during the reporting period, expressed in the currency of the store.`Required` `Filter(ge;le)`
 
-Type: **decimal (38, 3)**  
+Type: **decimal (18, 2)**  
 Category: **System**  
 Supported Filters: **GreaterThanOrLessThan**  
 Supports Order By: **False**  
@@ -454,7 +454,7 @@ Show in UI: **ShownByDefault**
 
 The total original cost of receipts during the reporting period, expressed in the base currency of the enterprise company.`Required` `Filter(ge;le)`
 
-Type: **decimal (38, 3)**  
+Type: **decimal (18, 2)**  
 Category: **System**  
 Supported Filters: **GreaterThanOrLessThan**  
 Supports Order By: **False**  
@@ -464,7 +464,7 @@ Show in UI: **ShownByDefault**
 
 The total original cost of receipts during the reporting period, expressed in the costing currency of the product.`Required` `Filter(ge;le)`
 
-Type: **decimal (38, 3)**  
+Type: **decimal (18, 2)**  
 Category: **System**  
 Supported Filters: **GreaterThanOrLessThan**  
 Supports Order By: **False**  
@@ -474,7 +474,7 @@ Show in UI: **ShownByDefault**
 
 The total quantity received during the reporting period, expressed in the base measurement unit of the product.`Required` `Filter(ge;le)`
 
-Type: **decimal (38, 3)**  
+Type: **decimal (18, 3)**  
 Category: **System**  
 Supported Filters: **GreaterThanOrLessThan**  
 Supports Order By: **False**  
@@ -484,7 +484,7 @@ Show in UI: **ShownByDefault**
 
 The total original cost of receipts during the reporting period, expressed in the currency of the store.`Required` `Filter(ge;le)`
 
-Type: **decimal (38, 3)**  
+Type: **decimal (18, 2)**  
 Category: **System**  
 Supported Filters: **GreaterThanOrLessThan**  
 Supports Order By: **False**  

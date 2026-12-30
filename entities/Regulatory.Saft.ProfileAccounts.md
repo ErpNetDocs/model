@@ -146,7 +146,6 @@ Show in UI: **HiddenByDefault**
 Internal general ledger account.
 
 Type: **[Accounts](Finance.Accounting.Accounts.md)**  
-Indexed: **True**  
 Category: **System**  
 Supported Filters: **Equals, EqualsIn**  
 Show in UI: **ShownByDefault**  

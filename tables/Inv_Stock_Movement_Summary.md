@@ -23,10 +23,10 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |[Closing_Receipt_Store_Cost](#closing_receipt_store_cost)|`decimal(38, 2)` ||
 |[Enterprise_Company_Id](#enterprise_company_id)|`uniqueidentifier` ||
 |[From_Date](#from_date)|`date` ||
-|[Issue_Base_Cost](#issue_base_cost)|`decimal(38, 2)` |The total original cost of issues during the reporting period, expressed in the base currency of the enterprise company. Excludes subsequent cost corrections.|
-|[Issue_Product_Cost](#issue_product_cost)|`decimal(38, 2)` |The total original cost of issues during the reporting period, expressed in the costing currency of the product. Excludes subsequent cost corrections.|
-|[Issue_Quantity_Base](#issue_quantity_base)|`decimal(38, 3)` |The total quantity issued during the reporting period, expressed in the base measurement unit of the product. Ordinary issues are represented as positive values.|
-|[Issue_Store_Cost](#issue_store_cost)|`decimal(38, 2)` |The total original cost of issues during the reporting period, expressed in the currency of the store. Excludes subsequent cost corrections.|
+|[Issue_Base_Cost](#issue_base_cost)|`decimal(18, 2)` |The total original cost of issues during the reporting period, expressed in the base currency of the enterprise company.|
+|[Issue_Product_Cost](#issue_product_cost)|`decimal(18, 2)` |The total original cost of issues during the reporting period, expressed in the costing currency of the product.|
+|[Issue_Quantity_Base](#issue_quantity_base)|`decimal(18, 3)` |The total quantity issued during the reporting period, expressed in the base measurement unit of the product. Ordinary issues are represented as positive values.|
+|[Issue_Store_Cost](#issue_store_cost)|`decimal(18, 2)` |The total original cost of issues during the reporting period, expressed in the currency of the store.|
 |[Lot_Id](#lot_id)|`uniqueidentifier` ||
 |[Opening_Balance_Base_Cost](#opening_balance_base_cost)|`decimal(38, 2)` ||
 |[Opening_Balance_Quantity_Base](#opening_balance_quantity_base)|`decimal(38, 3)` ||
@@ -40,10 +40,10 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |[Opening_Receipt_Store_Cost](#opening_receipt_store_cost)|`decimal(38, 2)` ||
 |[Product_Id](#product_id)|`uniqueidentifier` ||
 |[Product_Variant_Id](#product_variant_id)|`uniqueidentifier` ||
-|[Receipt_Base_Cost](#receipt_base_cost)|`decimal(38, 2)` |The total original cost of receipts during the reporting period, expressed in the base currency of the enterprise company. Excludes subsequent cost corrections.|
-|[Receipt_Product_Cost](#receipt_product_cost)|`decimal(38, 2)` |The total original cost of receipts during the reporting period, expressed in the costing currency of the product. Excludes subsequent cost corrections.|
-|[Receipt_Quantity_Base](#receipt_quantity_base)|`decimal(38, 3)` |The total quantity received during the reporting period, expressed in the base measurement unit of the product.|
-|[Receipt_Store_Cost](#receipt_store_cost)|`decimal(38, 2)` |The total original cost of receipts during the reporting period, expressed in the currency of the store. Excludes subsequent cost corrections.|
+|[Receipt_Base_Cost](#receipt_base_cost)|`decimal(18, 2)` |The total original cost of receipts during the reporting period, expressed in the base currency of the enterprise company.|
+|[Receipt_Product_Cost](#receipt_product_cost)|`decimal(18, 2)` |The total original cost of receipts during the reporting period, expressed in the costing currency of the product.|
+|[Receipt_Quantity_Base](#receipt_quantity_base)|`decimal(18, 3)` |The total quantity received during the reporting period, expressed in the base measurement unit of the product.|
+|[Receipt_Store_Cost](#receipt_store_cost)|`decimal(18, 2)` |The total original cost of receipts during the reporting period, expressed in the currency of the store.|
 |[Store_Id](#store_id)|`uniqueidentifier` ||
 |[To_Date](#to_date)|`date` ||
 
@@ -70,7 +70,7 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -103,7 +103,7 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3) (Allows NULL)|
+|Type|decimal(38, 3)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -136,7 +136,7 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -163,7 +163,7 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -190,7 +190,7 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3) (Allows NULL)|
+|Type|decimal(38, 3)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -217,7 +217,7 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -244,7 +244,7 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -271,7 +271,7 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -298,7 +298,7 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3) (Allows NULL)|
+|Type|decimal(38, 3)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -325,7 +325,7 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -385,7 +385,7 @@ Provides a reporting period summary of inventory movements and balances, grouped
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|date (Allows NULL)|
+|Type|date|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -395,12 +395,12 @@ Provides a reporting period summary of inventory movements and balances, grouped
 
 | Filter Type | Default | Include Nulls | Hidden by Default |
 | - | - | - | - |
-|Equals|`NULL`|yes|no|
+|Equals|`NULL`|no|no|
 
 ### Issue_Base_Cost
 
 
-The total original cost of issues during the reporting period, expressed in the base currency of the enterprise company. Excludes subsequent cost corrections.
+The total original cost of issues during the reporting period, expressed in the base currency of the enterprise company.
 
 | Property | Value |
 | - | - |
@@ -421,7 +421,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(18, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -436,7 +436,7 @@ The total original cost of issues during the reporting period, expressed in the 
 ### Issue_Product_Cost
 
 
-The total original cost of issues during the reporting period, expressed in the costing currency of the product. Excludes subsequent cost corrections.
+The total original cost of issues during the reporting period, expressed in the costing currency of the product.
 
 | Property | Value |
 | - | - |
@@ -457,7 +457,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(18, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -493,7 +493,7 @@ The total quantity issued during the reporting period, expressed in the base mea
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3) (Allows NULL)|
+|Type|decimal(18, 3)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -508,7 +508,7 @@ The total quantity issued during the reporting period, expressed in the base mea
 ### Issue_Store_Cost
 
 
-The total original cost of issues during the reporting period, expressed in the currency of the store. Excludes subsequent cost corrections.
+The total original cost of issues during the reporting period, expressed in the currency of the store.
 
 | Property | Value |
 | - | - |
@@ -529,7 +529,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(18, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -562,7 +562,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|yes|
-|Type|uniqueidentifier (Allows NULL)|
+|Type|uniqueidentifier|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -572,7 +572,7 @@ The total original cost of issues during the reporting period, expressed in the 
 
 | Filter Type | Default | Include Nulls | Hidden by Default |
 | - | - | - | - |
-|Equals|`NULL`|yes|no|
+|Equals|`NULL`|no|no|
 
 ### Opening_Balance_Base_Cost
 
@@ -595,7 +595,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -628,7 +628,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3) (Allows NULL)|
+|Type|decimal(38, 3)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -661,7 +661,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -688,7 +688,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -715,7 +715,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3) (Allows NULL)|
+|Type|decimal(38, 3)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -742,7 +742,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -769,7 +769,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -796,7 +796,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -823,7 +823,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3) (Allows NULL)|
+|Type|decimal(38, 3)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -850,7 +850,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(38, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -911,7 +911,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|yes|
-|Type|uniqueidentifier (Allows NULL)|
+|Type|uniqueidentifier|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -921,12 +921,12 @@ The total original cost of issues during the reporting period, expressed in the 
 
 | Filter Type | Default | Include Nulls | Hidden by Default |
 | - | - | - | - |
-|Equals|`NULL`|yes|no|
+|Equals|`NULL`|no|no|
 
 ### Receipt_Base_Cost
 
 
-The total original cost of receipts during the reporting period, expressed in the base currency of the enterprise company. Excludes subsequent cost corrections.
+The total original cost of receipts during the reporting period, expressed in the base currency of the enterprise company.
 
 | Property | Value |
 | - | - |
@@ -947,7 +947,7 @@ The total original cost of receipts during the reporting period, expressed in th
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(18, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -962,7 +962,7 @@ The total original cost of receipts during the reporting period, expressed in th
 ### Receipt_Product_Cost
 
 
-The total original cost of receipts during the reporting period, expressed in the costing currency of the product. Excludes subsequent cost corrections.
+The total original cost of receipts during the reporting period, expressed in the costing currency of the product.
 
 | Property | Value |
 | - | - |
@@ -983,7 +983,7 @@ The total original cost of receipts during the reporting period, expressed in th
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(18, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -1019,7 +1019,7 @@ The total quantity received during the reporting period, expressed in the base m
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3) (Allows NULL)|
+|Type|decimal(18, 3)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -1034,7 +1034,7 @@ The total quantity received during the reporting period, expressed in the base m
 ### Receipt_Store_Cost
 
 
-The total original cost of receipts during the reporting period, expressed in the currency of the store. Excludes subsequent cost corrections.
+The total original cost of receipts during the reporting period, expressed in the currency of the store.
 
 | Property | Value |
 | - | - |
@@ -1055,7 +1055,7 @@ The total original cost of receipts during the reporting period, expressed in th
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 2) (Allows NULL)|
+|Type|decimal(18, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -1122,7 +1122,7 @@ The total original cost of receipts during the reporting period, expressed in th
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|date (Allows NULL)|
+|Type|date|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -1132,6 +1132,6 @@ The total original cost of receipts during the reporting period, expressed in th
 
 | Filter Type | Default | Include Nulls | Hidden by Default |
 | - | - | - | - |
-|Equals|`NULL`|yes|no|
+|Equals|`NULL`|no|no|
 
 

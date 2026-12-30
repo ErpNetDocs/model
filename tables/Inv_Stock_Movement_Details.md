@@ -28,10 +28,10 @@ Provides detailed inventory movements for a specified reporting period by enterp
 |[Document_Date](#document_date)|`date` |The document date of the store transaction. NULL for opening balance records.|
 |[Enterprise_Company_Id](#enterprise_company_id)|`uniqueidentifier` |Enterprise Company|
 |[From_Date](#from_date)|`date` |The first date of the reporting period, inclusive. Must be the first day of a calendar month. The opening balance includes all inventory movements preceding this date.|
-|[Issue_Base_Cost](#issue_base_cost)|`decimal(38, 3)` |The total original cost of issues during the reporting period, expressed in the base currency of the enterprise company.|
-|[Issue_Product_Cost](#issue_product_cost)|`decimal(38, 3)` |The total original cost of issues during the reporting period, expressed in the costing currency of the product.|
-|[Issue_Quantity_Base](#issue_quantity_base)|`decimal(38, 3)` |The total quantity issued during the reporting period, expressed in the base measurement unit of the product. Ordinary issues are represented as positive values.|
-|[Issue_Store_Cost](#issue_store_cost)|`decimal(38, 3)` |The total original cost of issues during the reporting period, expressed in the currency of the store.|
+|[Issue_Base_Cost](#issue_base_cost)|`decimal(18, 2)` |The total original cost of issues during the reporting period, expressed in the base currency of the enterprise company.|
+|[Issue_Product_Cost](#issue_product_cost)|`decimal(18, 2)` |The total original cost of issues during the reporting period, expressed in the costing currency of the product.|
+|[Issue_Quantity_Base](#issue_quantity_base)|`decimal(18, 3)` |The total quantity issued during the reporting period, expressed in the base measurement unit of the product. Ordinary issues are represented as positive values.|
+|[Issue_Store_Cost](#issue_store_cost)|`decimal(18, 2)` |The total original cost of issues during the reporting period, expressed in the currency of the store.|
 |[Lot_Id](#lot_id)|`uniqueidentifier` |The lot of the product. NULL when no lot is specified.|
 |[Movement_Type](#movement_type)|`char(1)` Allowed: `I`, `R`|The direction of the inventory movement. NULL for opening balance records.|
 |[Opening_Balance_Base_Cost](#opening_balance_base_cost)|`decimal(38, 2)` |The original inventory cost at the beginning of the month, expressed in the base currency of the enterprise company.|
@@ -50,10 +50,10 @@ Provides detailed inventory movements for a specified reporting period by enterp
 |[Opening_Store_Cost](#opening_store_cost)|`decimal(38, 2)` |The contribution of the record to the inventory cost at the beginning of the reporting period, expressed in the currency of the store.|
 |[Product_Id](#product_id)|`uniqueidentifier` |The product for which the inventory movements are shown.|
 |[Product_Variant_Id](#product_variant_id)|`uniqueidentifier` |The specific variant of the product. NULL when no product variant is specified.|
-|[Receipt_Base_Cost](#receipt_base_cost)|`decimal(38, 3)` |The total original cost of receipts during the reporting period, expressed in the base currency of the enterprise company.|
-|[Receipt_Product_Cost](#receipt_product_cost)|`decimal(38, 3)` |The total original cost of receipts during the reporting period, expressed in the costing currency of the product.|
-|[Receipt_Quantity_Base](#receipt_quantity_base)|`decimal(38, 3)` |The total quantity received during the reporting period, expressed in the base measurement unit of the product.|
-|[Receipt_Store_Cost](#receipt_store_cost)|`decimal(38, 3)` |The total original cost of receipts during the reporting period, expressed in the currency of the store.|
+|[Receipt_Base_Cost](#receipt_base_cost)|`decimal(18, 2)` |The total original cost of receipts during the reporting period, expressed in the base currency of the enterprise company.|
+|[Receipt_Product_Cost](#receipt_product_cost)|`decimal(18, 2)` |The total original cost of receipts during the reporting period, expressed in the costing currency of the product.|
+|[Receipt_Quantity_Base](#receipt_quantity_base)|`decimal(18, 3)` |The total quantity received during the reporting period, expressed in the base measurement unit of the product.|
+|[Receipt_Store_Cost](#receipt_store_cost)|`decimal(18, 2)` |The total original cost of receipts during the reporting period, expressed in the currency of the store.|
 |[Row_Type](#row_type)|`char(1)` Allowed: `O`, `M`|Specifies whether the record represents an opening inventory balance or an individual inventory movement.|
 |[Running_Balance_Base_Cost](#running_balance_base_cost)|`decimal(18, 2)` |The cumulative net original cost of inventory movements within the reporting period through the current movement, expressed in the base currency of the enterprise company. NULL for opening balance records. This is a non-additive measure.|
 |[Running_Balance_Product_Cost](#running_balance_product_cost)|`decimal(18, 2)` |The cumulative net original cost of inventory movements within the reporting period through the current movement, expressed in the costing currency of the product. NULL for opening balance records. This is a non-additive measure.|
@@ -631,7 +631,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3)|
+|Type|decimal(18, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -667,7 +667,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3)|
+|Type|decimal(18, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -703,7 +703,7 @@ The total quantity issued during the reporting period, expressed in the base mea
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3)|
+|Type|decimal(18, 3)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -739,7 +739,7 @@ The total original cost of issues during the reporting period, expressed in the 
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3)|
+|Type|decimal(18, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -1353,7 +1353,7 @@ The total original cost of receipts during the reporting period, expressed in th
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3)|
+|Type|decimal(18, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -1389,7 +1389,7 @@ The total original cost of receipts during the reporting period, expressed in th
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3)|
+|Type|decimal(18, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -1425,7 +1425,7 @@ The total quantity received during the reporting period, expressed in the base m
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3)|
+|Type|decimal(18, 3)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
@@ -1461,7 +1461,7 @@ The total original cost of receipts during the reporting period, expressed in th
 |Sortable|no|
 |Summary Type|None|
 |Supports EQUALS_IN|no|
-|Type|decimal(38, 3)|
+|Type|decimal(18, 2)|
 |UI Memo Editor|no|
 |UI Width|Medium|
 |User Login|no|
