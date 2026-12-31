@@ -32,8 +32,8 @@ Customers represent external persons or organizations that purchase goods or ser
 |[Enterprise_Company_Id](#enterprise_company_id)|`uniqueidentifier` |The Enterprise Company for which this customer is recorded. The same external party can be listed with different conditions for the different enterprise companies.|
 |[From_Date](#from_date)|`datetime` |Start date of the customer relationship|
 |[Grace_Period_Days](#grace_period_days)|`int` |Number of days after the payment deadline, during which the system still allows new sales orders for the customer.|
-|[Min_Shelf_Life_Days](#min_shelf_life_days)|`int` |The minimum number of calendar days remaining until product expiry on the date of delivery to the customer. Applies when no product-specific requirement is defined. If both days and percentage are specified, the stricter requirement applies. NULL means no requirement is specified in days.|
-|[Min_Shelf_Life_Percent](#min_shelf_life_percent)|`decimal(7, 6)` |The minimum remaining shelf life on the date of delivery to the customer, expressed as a percentage of the product’s total shelf life. Applies when no product-specific requirement is defined. If both days and percentage are specified, the stricter requirement applies. NULL means no percentage requirement is specified.|
+|[Min_Shelf_Life_Days](#min_shelf_life_days)|`int` |Minimum number of calendar days of shelf life that must remain on the delivery date. Applies when no product-specific requirement is defined. Entering a value automatically clears the Minimum Remaining Shelf Life Percent field. If this field is blank, no requirement is specified in days.|
+|[Min_Shelf_Life_Percent](#min_shelf_life_percent)|`decimal(7, 6)` |Minimum percentage of the product’s total shelf life that must remain on the delivery date. Applies when no product-specific requirement is defined. Entering a value automatically clears the Minimum Remaining Shelf Life Days field. If this field is blank, no requirement is specified as a percentage.|
 |[Party_Id](#party_id)|`uniqueidentifier` |Base party Id|
 |[Persist_Sales_Orders_Lots](#persist_sales_orders_lots)|`bit` |If checked, specifies that the lots set in the Sales orders for this customer, cannot be changed during the execution of the Store transactions for these Sales orders.|
 |[Row_Version](#row_version)|`timestamp` ||
@@ -778,7 +778,7 @@ Number of days after the payment deadline, during which the system still allows 
 ### Min_Shelf_Life_Days
 
 
-The minimum number of calendar days remaining until product expiry on the date of delivery to the customer. Applies when no product-specific requirement is defined. If both days and percentage are specified, the stricter requirement applies. NULL means no requirement is specified in days.
+Minimum number of calendar days of shelf life that must remain on the delivery date. Applies when no product-specific requirement is defined. Entering a value automatically clears the Minimum Remaining Shelf Life Percent field. If this field is blank, no requirement is specified in days.
 
 | Property | Value |
 | - | - |
@@ -815,7 +815,7 @@ The minimum number of calendar days remaining until product expiry on the date o
 ### Min_Shelf_Life_Percent
 
 
-The minimum remaining shelf life on the date of delivery to the customer, expressed as a percentage of the product’s total shelf life. Applies when no product-specific requirement is defined. If both days and percentage are specified, the stricter requirement applies. NULL means no percentage requirement is specified.
+Minimum percentage of the product’s total shelf life that must remain on the delivery date. Applies when no product-specific requirement is defined. Entering a value automatically clears the Minimum Remaining Shelf Life Days field. If this field is blank, no requirement is specified as a percentage.
 
 | Property | Value |
 | - | - |

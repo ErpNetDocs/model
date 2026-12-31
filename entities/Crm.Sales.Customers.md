@@ -63,8 +63,8 @@ Aggregate Tree
 | [DefaultPaymentTermDays](Crm.Sales.Customers.md#defaultpaymenttermdays) | int32 | Default payment term in days when issuing documents for this customer`Required` `Default(0)` |
 | [FromDate](Crm.Sales.Customers.md#fromdate) | datetime __nullable__ | Start date of the customer relationship`Default(Today)` `Filter(ge;le)` |
 | [GracePeriodDays](Crm.Sales.Customers.md#graceperioddays) | int32 | Number of days after the payment deadline, during which the system still allows new sales orders for the customer.`Required` `Default(0)` |
-| [MinShelfLifeDays](Crm.Sales.Customers.md#minshelflifedays) | int32 __nullable__ | The minimum number of calendar days remaining until product expiry on the date of delivery to the customer. Applies when no product-specific requirement is defined. If both days and percentage are specified, the stricter requirement applies. NULL means no requirement is specified in days.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35` |
-| [MinShelfLifePercent](Crm.Sales.Customers.md#minshelflifepercent) | decimal (7, 6) __nullable__ | The minimum remaining shelf life on the date of delivery to the customer, expressed as a percentage of the product’s total shelf life. Applies when no product-specific requirement is defined. If both days and percentage are specified, the stricter requirement applies. NULL means no percentage requirement is specified.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35` |
+| [MinShelfLifeDays](Crm.Sales.Customers.md#minshelflifedays) | int32 __nullable__ | Minimum number of calendar days of shelf life that must remain on the delivery date. Applies when no product-specific requirement is defined. Entering a value automatically clears the Minimum Remaining Shelf Life Percent field. If this field is blank, no requirement is specified in days.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35` |
+| [MinShelfLifePercent](Crm.Sales.Customers.md#minshelflifepercent) | decimal (7, 6) __nullable__ | Minimum percentage of the product’s total shelf life that must remain on the delivery date. Applies when no product-specific requirement is defined. Entering a value automatically clears the Minimum Remaining Shelf Life Days field. If this field is blank, no requirement is specified as a percentage.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35` |
 | [Number](Crm.Sales.Customers.md#number) | string (16) __nullable__ | Unique customer number`Filter(eq;like)` `ORD` |
 | [PersistSalesOrdersLots](Crm.Sales.Customers.md#persistsalesorderslots) | boolean | If checked, specifies that the lots set in the Sales orders for this customer, cannot be changed during the execution of the Store transactions for these Sales orders.`Required` `Default(false)` `Filter(eq)` |
 | [ThruDate](Crm.Sales.Customers.md#thrudate) | datetime __nullable__ | The date of customer relationship termination. NULL for active customers.`Filter(ge;le)` |
@@ -236,7 +236,7 @@ Show in UI: **ShownByDefault**
 
 ### MinShelfLifeDays
 
-The minimum number of calendar days remaining until product expiry on the date of delivery to the customer. Applies when no product-specific requirement is defined. If both days and percentage are specified, the stricter requirement applies. NULL means no requirement is specified in days.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35`
+Minimum number of calendar days of shelf life that must remain on the delivery date. Applies when no product-specific requirement is defined. Entering a value automatically clears the Minimum Remaining Shelf Life Percent field. If this field is blank, no requirement is specified in days.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35`
 
 Type: **int32 __nullable__**  
 Category: **System**  
@@ -244,9 +244,11 @@ Supported Filters: **Equals, GreaterThanOrLessThan**
 Supports Order By: **False**  
 Show in UI: **ShownByDefault**  
 
+Front-End Recalc Expressions:  
+`IIF( ( obj.MinShelfLifePercent != null), Convert( null, Nullable`1), obj.MinShelfLifeDays)`
 ### MinShelfLifePercent
 
-The minimum remaining shelf life on the date of delivery to the customer, expressed as a percentage of the product’s total shelf life. Applies when no product-specific requirement is defined. If both days and percentage are specified, the stricter requirement applies. NULL means no percentage requirement is specified.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35`
+Minimum percentage of the product’s total shelf life that must remain on the delivery date. Applies when no product-specific requirement is defined. Entering a value automatically clears the Minimum Remaining Shelf Life Days field. If this field is blank, no requirement is specified as a percentage.`Filter(eq;ge;le)` `Introduced in version 27.1.2.35`
 
 Type: **decimal (7, 6) __nullable__**  
 Category: **System**  
@@ -254,6 +256,8 @@ Supported Filters: **Equals, GreaterThanOrLessThan**
 Supports Order By: **False**  
 Show in UI: **ShownByDefault**  
 
+Front-End Recalc Expressions:  
+`IIF( ( obj.MinShelfLifeDays != null), Convert( null, Nullable`1), obj.MinShelfLifePercent)`
 ### Number
 
 Unique customer number`Filter(eq;like)` `ORD`

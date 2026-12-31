@@ -25,8 +25,8 @@ Customer Products represent the products that are contractually agreed and liste
 |[In_Store_Min_Quantity](#in_store_min_quantity)|`decimal(10, 3)` |Minimum quantity maintained by the customer. Measurement unit is Product.MeasurementUnit|
 |[In_Store_Quantity_Unit_Id](#in_store_quantity_unit_id)|`uniqueidentifier` |Location in store, like row, stand, etc.|
 |[Is_Active](#is_active)|`bit` |Indicates whether this customer product definition is active|
-|[Min_Shelf_Life_Days](#min_shelf_life_days)|`int` |The minimum number of calendar days remaining until product expiry on the date of delivery to the customer. If both days and percentage are specified, the stricter requirement applies. If both fields are NULL, the requirements defined for the customer apply.|
-|[Min_Shelf_Life_Percent](#min_shelf_life_percent)|`decimal(7, 6)` |The minimum remaining shelf life of the product on the date of delivery to the customer, expressed as a percentage of its total shelf life. If both days and percentage are specified, the stricter requirement applies. If both fields are NULL, the requirements defined for the customer apply.|
+|[Min_Shelf_Life_Days](#min_shelf_life_days)|`int` |Minimum number of calendar days of shelf life that must remain on the delivery date. Entering a value automatically clears the Minimum Remaining Shelf Life Percent field. If both fields are blank, the requirements defined for the customer apply.|
+|[Min_Shelf_Life_Percent](#min_shelf_life_percent)|`decimal(7, 6)` |Minimum percentage of the product’s total shelf life that must remain on the delivery date. Entering a value automatically clears the Minimum Remaining Shelf Life Days field. If both fields are blank, the requirements defined for the customer apply.|
 |[Notes](#notes)|`nvarchar(254)` |Notes for the listing|
 |[OrderMultiple](#ordermultiple)|`decimal(10, 3)` |Determines the step when the system offers a quantity to order|
 |[Product_Id](#product_id)|`uniqueidentifier` |The product, which is listed for the customer|
@@ -400,7 +400,7 @@ Indicates whether this customer product definition is active
 ### Min_Shelf_Life_Days
 
 
-The minimum number of calendar days remaining until product expiry on the date of delivery to the customer. If both days and percentage are specified, the stricter requirement applies. If both fields are NULL, the requirements defined for the customer apply.
+Minimum number of calendar days of shelf life that must remain on the delivery date. Entering a value automatically clears the Minimum Remaining Shelf Life Percent field. If both fields are blank, the requirements defined for the customer apply.
 
 | Property | Value |
 | - | - |
@@ -437,7 +437,7 @@ The minimum number of calendar days remaining until product expiry on the date o
 ### Min_Shelf_Life_Percent
 
 
-The minimum remaining shelf life of the product on the date of delivery to the customer, expressed as a percentage of its total shelf life. If both days and percentage are specified, the stricter requirement applies. If both fields are NULL, the requirements defined for the customer apply.
+Minimum percentage of the product’s total shelf life that must remain on the delivery date. Entering a value automatically clears the Minimum Remaining Shelf Life Days field. If both fields are blank, the requirements defined for the customer apply.
 
 | Property | Value |
 | - | - |
